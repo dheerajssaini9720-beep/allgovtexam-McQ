@@ -420,5 +420,257 @@
         "en": "The inauguration was at Info Valley-II, Jatni, near Bhubaneswar, Odisha. The same day the PM was in Varanasi, where he watched the IAF Day aerial display."
       }
     }
+  ],
+  "2026-12-30": [
+    {
+      "q": {
+        "hi": "FIDE World Rapid Chess Championship 2026 का खिताब किस भारतीय ग्रैंडमास्टर ने जीता?",
+        "en": "Which Indian Grandmaster won the FIDE World Rapid Chess Championship 2026 title?"
+      },
+      "options": {
+        "hi": [
+          "आर. प्रग्गनानंद",
+          "प्रणव वी (प्रणव वेंकटेश)",
+          "विश्वनाथन आनंद",
+          "डी. गुकेश"
+        ],
+        "en": [
+          "R. Praggnanandhaa",
+          "Pranav V (Pranav Venkatesh)",
+          "Viswanathan Anand",
+          "D. Gukesh"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "hi": "प्रणव वेंकटेश ने इस्तांबुल (तुर्किये) में 13 में से 10 अंक लेकर खिताब जीता और अंतिम राउंड में प्रग्गनानंद को हराया।",
+        "en": "Pranav Venkatesh won the title in Istanbul, Türkiye, scoring 10 out of 13 and beating Praggnanandhaa in the final round."
+      }
+    },
+    {
+      "q": {
+        "hi": "दिसंबर 2026 में अटल पेंशन योजना (APY) के कुल नामांकन किस आंकड़े को पार कर गए?",
+        "en": "In December 2026, Atal Pension Yojana (APY) gross enrolments crossed which figure?"
+      },
+      "options": {
+        "hi": [
+          "8 करोड़",
+          "9 करोड़",
+          "10 करोड़",
+          "12 करोड़"
+        ],
+        "en": [
+          "8 crore",
+          "9 crore",
+          "10 crore",
+          "12 crore"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "hi": "वित्त मंत्रालय ने बताया कि APY नामांकन 10 करोड़ पार कर गए; वित्त वर्ष 2026-27 में महिला नामांकन का हिस्सा 55.35% रहा।",
+        "en": "The Finance Ministry said APY enrolments crossed 10 crore; women accounted for 55.35% of enrolments in FY 2026-27."
+      }
+    },
+    {
+      "q": {
+        "hi": "जनगणना 2027 भारत की कौन-सी जनगणना होगी?",
+        "en": "Census 2027 will be which Census of India?"
+      },
+      "options": {
+        "hi": [
+          "16वीं",
+          "15वीं",
+          "17वीं",
+          "18वीं"
+        ],
+        "en": [
+          "16th",
+          "15th",
+          "17th",
+          "18th"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "hi": "जनगणना 2027 भारत की 16वीं जनगणना है। शेष राज्यों/केंद्र शासित प्रदेशों में जनसंख्या गणना 25 जनवरी से 28 फरवरी 2027 तक निर्धारित है।",
+        "en": "Census 2027 is India's 16th Census. Population enumeration in the remaining States/UTs is scheduled from 25 January to 28 February 2027."
+      }
+    },
+    {
+      "q": {
+        "hi": "राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक 2026 के तहत खिलाड़ियों को प्रतिबंधित दवाएं देने पर अधिकतम कितनी जेल हो सकती है?",
+        "en": "Under the National Anti-Doping (Amendment) Bill 2026, what is the maximum jail term for supplying banned drugs to athletes?"
+      },
+      "options": {
+        "hi": [
+          "2 वर्ष",
+          "3 वर्ष",
+          "5 वर्ष",
+          "7 वर्ष"
+        ],
+        "en": [
+          "2 years",
+          "3 years",
+          "5 years",
+          "7 years"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "hi": "विधेयक में अधिकतम 5 वर्ष की जेल का प्रावधान है, और खिलाड़ी नाबालिग हो तो 10 वर्ष तक। यह राष्ट्रीय डोपिंग-रोधी अधिनियम, 2022 में संशोधन करता है।",
+        "en": "The Bill provides up to five years in jail, or 10 if the athlete is a minor. It amends the National Anti-Doping Act, 2022."
+      }
+    },
+    {
+      "q": {
+        "hi": "DRDO ने उन्नत Pinaka Long Range Guided Rocket का सफल परीक्षण कहां किया?",
+        "en": "Where did DRDO successfully flight-test the advanced Pinaka Long Range Guided Rocket?"
+      },
+      "options": {
+        "hi": [
+          "पोखरण, राजस्थान",
+          "चांदीपुर, ओडिशा",
+          "श्रीहरिकोटा, आंध्र प्रदेश",
+          "महाजन, राजस्थान"
+        ],
+        "en": [
+          "Pokhran, Rajasthan",
+          "Chandipur, Odisha",
+          "Sriharikota, Andhra Pradesh",
+          "Mahajan, Rajasthan"
+        ]
+      },
+      "answer": 1,
+      "explain": {
+        "hi": "DRDO ने 29 दिसंबर 2026 को ओडिशा के चांदीपुर से उन्नत Pinaka निर्देशित रॉकेट का सफल उड़ान परीक्षण किया।",
+        "en": "DRDO carried out a successful flight test of the advanced Pinaka guided rocket from Chandipur, Odisha, on 29 December 2026."
+      }
+    },
+    {
+      "q": {
+        "hi": "राष्ट्रपति द्रौपदी मुर्मू ने लगभग 132 एकड़ का 'राष्ट्रपति उद्यान' किस शहर में उद्घाटित किया?",
+        "en": "In which city did President Droupadi Murmu inaugurate the roughly 132-acre 'Rashtrapati Udyan'?"
+      },
+      "options": {
+        "hi": [
+          "लखनऊ",
+          "जयपुर",
+          "देहरादून",
+          "शिमला"
+        ],
+        "en": [
+          "Lucknow",
+          "Jaipur",
+          "Dehradun",
+          "Shimla"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "hi": "राष्ट्रपति उद्यान देहरादून में है, जिसमें नौ थीम गार्डन हैं; यह 1 जनवरी 2027 से आगंतुकों के लिए खुलना था।",
+        "en": "Rashtrapati Udyan is in Dehradun and has nine theme gardens; it was to open to visitors from 1 January 2027."
+      }
+    },
+    {
+      "q": {
+        "hi": "रेलवे (संशोधन) विधेयक 2026 रेलवे की कौन-सी नई श्रेणी जोड़ता है?",
+        "en": "The Railways (Amendment) Bill 2026 adds which new category of railways?"
+      },
+      "options": {
+        "hi": [
+          "सहकारी रेलवे",
+          "निजी रेलवे",
+          "मेट्रो रेलवे",
+          "अधिसूचित रेलवे (Notified Railway)"
+        ],
+        "en": [
+          "Cooperative Railway",
+          "Private Railway",
+          "Metro Railway",
+          "Notified Railway"
+        ]
+      },
+      "answer": 3,
+      "explain": {
+        "hi": "विधेयक रेलवे अधिनियम, 1989 में संशोधन कर हाई-स्पीड लाइनों और नई तकनीकों के लिए 'अधिसूचित रेलवे' नामक तीसरी श्रेणी जोड़ता है।",
+        "en": "The Bill amends the Railways Act, 1989 and adds a third category, 'Notified Railway', for high-speed lines and newer technologies."
+      }
+    },
+    {
+      "q": {
+        "hi": "RBI की रिपोर्ट के अनुसार सितंबर 2026 में बैंकों का सकल NPA अनुपात कितना रहा?",
+        "en": "According to the RBI report, what was banks' gross NPA ratio in September 2026?"
+      },
+      "options": {
+        "hi": [
+          "1.5%",
+          "2.5%",
+          "3.1%",
+          "4.0%"
+        ],
+        "en": [
+          "1.5%",
+          "2.5%",
+          "3.1%",
+          "4.0%"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "hi": "RBI की 'Report on Trend and Progress of Banking in India' के अनुसार सकल NPA सितंबर 2026 में 1.5% रहा, जो कई दशकों का न्यूनतम स्तर है।",
+        "en": "The RBI's Report on Trend and Progress of Banking in India put gross NPAs at 1.5% in September 2026, a multi-decade low."
+      }
+    },
+    {
+      "q": {
+        "hi": "7वें राष्ट्रीय जल पुरस्कार 2025 में सर्वश्रेष्ठ राज्य श्रेणी में पहला स्थान किसे मिला?",
+        "en": "Which State secured first position in the Best State category of the 7th National Water Awards 2025?"
+      },
+      "options": {
+        "hi": [
+          "गुजरात",
+          "हरियाणा",
+          "उत्तर प्रदेश",
+          "मध्य प्रदेश"
+        ],
+        "en": [
+          "Gujarat",
+          "Haryana",
+          "Uttar Pradesh",
+          "Madhya Pradesh"
+        ]
+      },
+      "answer": 2,
+      "explain": {
+        "hi": "राष्ट्रपति मुर्मू ने 28 दिसंबर 2026 को नई दिल्ली में पुरस्कार दिए; उत्तर प्रदेश पहला, हरियाणा दूसरा और गुजरात तीसरा रहा।",
+        "en": "President Murmu presented the awards in New Delhi on 28 December 2026; Uttar Pradesh was first, Haryana second and Gujarat third."
+      }
+    },
+    {
+      "q": {
+        "hi": "Rare Earth Permanent Magnet Scheme का कुल परिव्यय कितना है, जिसके तहत पहले पांच लाभार्थी चुने गए?",
+        "en": "What is the total outlay of the Rare Earth Permanent Magnet Scheme, under which the first five beneficiaries were selected?"
+      },
+      "options": {
+        "hi": [
+          "₹7,280 करोड़",
+          "₹5,280 करोड़",
+          "₹6,280 करोड़",
+          "₹8,280 करोड़"
+        ],
+        "en": [
+          "Rs 7,280 crore",
+          "Rs 5,280 crore",
+          "Rs 6,280 crore",
+          "Rs 8,280 crore"
+        ]
+      },
+      "answer": 0,
+      "explain": {
+        "hi": "₹7,280 करोड़ की योजना के तहत पांच लाभार्थियों को वार्षिक 5,400 टन दुर्लभ मृदा स्थायी चुंबक क्षमता के लिए आशय पत्र मिले।",
+        "en": "Under the Rs 7,280 crore scheme, five beneficiaries received Letters of Intent for 5,400 tonnes of annual rare earth permanent magnet capacity."
+      }
+    }
   ]
 }
