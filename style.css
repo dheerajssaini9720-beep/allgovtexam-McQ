@@ -16,7 +16,7 @@
 body {
 
 
-    background-color: rgb(254, 235, 235);
+    background: linear-gradient(180deg, #e8f1ff 0%, #ffffff 430px, #f3f7ff 100%);
     scroll-behavior: smooth;
 }
 
@@ -31,6 +31,36 @@ body {
     height: 400px;
     object-fit: fill;
     display: block;
+}
+
+/* Simple halka banner (bina bhaari photo ke, tez load hota hai) */
+.site-banner {
+    background: linear-gradient(120deg, #123a7d 0%, #1b61bd 55%, #2f8fe8 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 42px 16px 38px;
+}
+.site-banner-title {
+    font-size: clamp(30px, 6vw, 52px);
+    font-weight: 800;
+    letter-spacing: .3px;
+    line-height: 1.15;
+}
+.site-banner-tagline {
+    margin-top: 8px;
+    font-size: clamp(16px, 3vw, 23px);
+    font-weight: 600;
+    color: #dbeafe;
+}
+.site-banner-sub {
+    margin-top: 14px;
+    display: inline-block;
+    background: rgba(255,255,255,.16);
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 999px;
+    padding: 6px 18px;
+    font-size: 14px;
+    font-weight: 700;
 }
 
 .round-pic {
