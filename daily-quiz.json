@@ -6,8 +6,18 @@
         "en": "Which city hosted the 20th Asian Games 2026 (19 September – 4 October)?"
       },
       "options": {
-        "hi": ["हांगझोऊ (चीन)", "जकार्ता (इंडोनेशिया)", "इंचियोन (दक्षिण कोरिया)", "आइची-नागोया (जापान)"],
-        "en": ["Hangzhou (China)", "Jakarta (Indonesia)", "Incheon (South Korea)", "Aichi-Nagoya (Japan)"]
+        "hi": [
+          "हांगझोऊ (चीन)",
+          "जकार्ता (इंडोनेशिया)",
+          "इंचियोन (दक्षिण कोरिया)",
+          "आइची-नागोया (जापान)"
+        ],
+        "en": [
+          "Hangzhou (China)",
+          "Jakarta (Indonesia)",
+          "Incheon (South Korea)",
+          "Aichi-Nagoya (Japan)"
+        ]
       },
       "answer": 3,
       "explain": {
@@ -21,8 +31,18 @@
         "en": "How many medals did India win in total at the Asian Games 2026, and what rank did it get?"
       },
       "options": {
-        "hi": ["70 पदक, 5वाँ स्थान", "85 पदक, चौथा स्थान", "99 पदक, तीसरा स्थान", "106 पदक, चौथा स्थान"],
-        "en": ["70 medals, 5th place", "85 medals, 4th place", "99 medals, 3rd place", "106 medals, 4th place"]
+        "hi": [
+          "70 पदक, 5वाँ स्थान",
+          "85 पदक, चौथा स्थान",
+          "99 पदक, तीसरा स्थान",
+          "106 पदक, चौथा स्थान"
+        ],
+        "en": [
+          "70 medals, 5th place",
+          "85 medals, 4th place",
+          "99 medals, 3rd place",
+          "106 medals, 4th place"
+        ]
       },
       "answer": 1,
       "explain": {
@@ -36,8 +56,18 @@
         "en": "Whom did the Indian men's hockey team beat 5-1 in the Asian Games 2026 final to retain the title?"
       },
       "options": {
-        "hi": ["पाकिस्तान", "जापान", "मलेशिया", "दक्षिण कोरिया"],
-        "en": ["Pakistan", "Japan", "Malaysia", "South Korea"]
+        "hi": [
+          "पाकिस्तान",
+          "जापान",
+          "मलेशिया",
+          "दक्षिण कोरिया"
+        ],
+        "en": [
+          "Pakistan",
+          "Japan",
+          "Malaysia",
+          "South Korea"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -51,8 +81,18 @@
         "en": "Who became only the second Indian woman boxer after Mary Kom to win an Asian Games gold, at the 2026 edition?"
       },
       "options": {
-        "hi": ["लवलीना बोरगोहेन", "निकहत ज़रीन", "नीतू घनघस", "मंजू रानी"],
-        "en": ["Lovlina Borgohain", "Nikhat Zareen", "Nitu Ghanghas", "Manju Rani"]
+        "hi": [
+          "लवलीना बोरगोहेन",
+          "निकहत ज़रीन",
+          "नीतू घनघस",
+          "मंजू रानी"
+        ],
+        "en": [
+          "Lovlina Borgohain",
+          "Nikhat Zareen",
+          "Nitu Ghanghas",
+          "Manju Rani"
+        ]
       },
       "answer": 0,
       "explain": {
@@ -66,8 +106,18 @@
         "en": "For which discovery was the Nobel Prize 2026 in Physiology or Medicine awarded?"
       },
       "options": {
-        "hi": ["mRNA वैक्सीन तकनीक", "CRISPR जीन एडिटिंग", "प्रकाश-नियंत्रित आयन चैनल और ऑप्टोजेनेटिक्स", "GLP-1 दवाएँ"],
-        "en": ["mRNA vaccine technology", "CRISPR gene editing", "Light-gated ion channels and optogenetics", "GLP-1 drugs"]
+        "hi": [
+          "mRNA वैक्सीन तकनीक",
+          "CRISPR जीन एडिटिंग",
+          "प्रकाश-नियंत्रित आयन चैनल और ऑप्टोजेनेटिक्स",
+          "GLP-1 दवाएँ"
+        ],
+        "en": [
+          "mRNA vaccine technology",
+          "CRISPR gene editing",
+          "Light-gated ion channels and optogenetics",
+          "GLP-1 drugs"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -81,8 +131,18 @@
         "en": "Who won the Nobel Prize in Physics 2026 for contributions to the IceCube Neutrino Observatory?"
       },
       "options": {
-        "hi": ["फ्रांसिस हैल्ज़ेन", "ऐन ल'ह्यूलियर", "रोजर पेनरोज़", "सॉल पर्लमटर"],
-        "en": ["Francis Halzen", "Anne L'Huillier", "Roger Penrose", "Saul Perlmutter"]
+        "hi": [
+          "फ्रांसिस हैल्ज़ेन",
+          "ऐन ल'ह्यूलियर",
+          "रोजर पेनरोज़",
+          "सॉल पर्लमटर"
+        ],
+        "en": [
+          "Francis Halzen",
+          "Anne L'Huillier",
+          "Roger Penrose",
+          "Saul Perlmutter"
+        ]
       },
       "answer": 0,
       "explain": {
@@ -96,8 +156,18 @@
         "en": "Henri B. Kagan and Kenso Soai won the Nobel Prize in Chemistry 2026 for work in which area?"
       },
       "options": {
-        "hi": ["मेटल-ऑर्गेनिक फ्रेमवर्क", "क्लिक केमिस्ट्री", "प्रोटीन डिज़ाइन", "असममित कार्बनिक संश्लेषण"],
-        "en": ["Metal-organic frameworks", "Click chemistry", "Protein design", "Asymmetric organic synthesis"]
+        "hi": [
+          "मेटल-ऑर्गेनिक फ्रेमवर्क",
+          "क्लिक केमिस्ट्री",
+          "प्रोटीन डिज़ाइन",
+          "असममित कार्बनिक संश्लेषण"
+        ],
+        "en": [
+          "Metal-organic frameworks",
+          "Click chemistry",
+          "Protein design",
+          "Asymmetric organic synthesis"
+        ]
       },
       "answer": 3,
       "explain": {
@@ -111,8 +181,18 @@
         "en": "Who won the Nobel Prize in Literature 2026?"
       },
       "options": {
-        "hi": ["हान कांग", "ऐन कार्सन", "योन फ़ॉसे", "लुईस ग्लिक"],
-        "en": ["Han Kang", "Anne Carson", "Jon Fosse", "Louise Glück"]
+        "hi": [
+          "हान कांग",
+          "ऐन कार्सन",
+          "योन फ़ॉसे",
+          "लुईस ग्लिक"
+        ],
+        "en": [
+          "Han Kang",
+          "Anne Carson",
+          "Jon Fosse",
+          "Louise Glück"
+        ]
       },
       "answer": 1,
       "explain": {
@@ -126,8 +206,18 @@
         "en": "Which Indian-origin jurist won the Nobel Peace Prize 2026?"
       },
       "options": {
-        "hi": ["नरगिस मोहम्मदी", "मारिया कोरिना मचाडो", "नवनीतम 'नवी' पिल्लै", "अबी अहमद"],
-        "en": ["Narges Mohammadi", "María Corina Machado", "Navanethem 'Navi' Pillay", "Abiy Ahmed"]
+        "hi": [
+          "नरगिस मोहम्मदी",
+          "मारिया कोरिना मचाडो",
+          "नवनीतम 'नवी' पिल्लै",
+          "अबी अहमद"
+        ],
+        "en": [
+          "Narges Mohammadi",
+          "María Corina Machado",
+          "Navanethem 'Navi' Pillay",
+          "Abiy Ahmed"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -141,8 +231,18 @@
         "en": "What was the prize money for each Nobel Prize category in 2026?"
       },
       "options": {
-        "hi": ["9 मिलियन स्वीडिश क्रोना", "10 मिलियन स्वीडिश क्रोना", "11 मिलियन स्वीडिश क्रोना", "12 मिलियन स्वीडिश क्रोना"],
-        "en": ["9 million SEK", "10 million SEK", "11 million SEK", "12 million SEK"]
+        "hi": [
+          "9 मिलियन स्वीडिश क्रोना",
+          "10 मिलियन स्वीडिश क्रोना",
+          "11 मिलियन स्वीडिश क्रोना",
+          "12 मिलियन स्वीडिश क्रोना"
+        ],
+        "en": [
+          "9 million SEK",
+          "10 million SEK",
+          "11 million SEK",
+          "12 million SEK"
+        ]
       },
       "answer": 3,
       "explain": {
@@ -156,8 +256,18 @@
         "en": "Who won the FIFA World Cup 2026 final?"
       },
       "options": {
-        "hi": ["अर्जेंटीना", "फ्रांस", "स्पेन", "इंग्लैंड"],
-        "en": ["Argentina", "France", "Spain", "England"]
+        "hi": [
+          "अर्जेंटीना",
+          "फ्रांस",
+          "स्पेन",
+          "इंग्लैंड"
+        ],
+        "en": [
+          "Argentina",
+          "France",
+          "Spain",
+          "England"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -171,8 +281,18 @@
         "en": "Who won the Golden Ball (best player) at the FIFA World Cup 2026?"
       },
       "options": {
-        "hi": ["लियोनेल मेसी", "रोड्री", "किलियन एम्बाप्पे", "जूड बेलिंगहैम"],
-        "en": ["Lionel Messi", "Rodri", "Kylian Mbappé", "Jude Bellingham"]
+        "hi": [
+          "लियोनेल मेसी",
+          "रोड्री",
+          "किलियन एम्बाप्पे",
+          "जूड बेलिंगहैम"
+        ],
+        "en": [
+          "Lionel Messi",
+          "Rodri",
+          "Kylian Mbappé",
+          "Jude Bellingham"
+        ]
       },
       "answer": 1,
       "explain": {
@@ -186,8 +306,18 @@
         "en": "By how many runs did India beat New Zealand in the ICC Men's T20 World Cup 2026 final at Ahmedabad?"
       },
       "options": {
-        "hi": ["86 रन", "96 रन", "105 रन", "118 रन"],
-        "en": ["86 runs", "96 runs", "105 runs", "118 runs"]
+        "hi": [
+          "86 रन",
+          "96 रन",
+          "105 रन",
+          "118 रन"
+        ],
+        "en": [
+          "86 runs",
+          "96 runs",
+          "105 runs",
+          "118 runs"
+        ]
       },
       "answer": 1,
       "explain": {
@@ -201,8 +331,18 @@
         "en": "Who was named Player of the Tournament at the T20 World Cup 2026?"
       },
       "options": {
-        "hi": ["जसप्रीत बुमराह", "साहिबज़ादा फ़रहान", "संजू सैमसन", "विल जैक्स"],
-        "en": ["Jasprit Bumrah", "Sahibzada Farhan", "Sanju Samson", "Will Jacks"]
+        "hi": [
+          "जसप्रीत बुमराह",
+          "साहिबज़ादा फ़रहान",
+          "संजू सैमसन",
+          "विल जैक्स"
+        ],
+        "en": [
+          "Jasprit Bumrah",
+          "Sahibzada Farhan",
+          "Sanju Samson",
+          "Will Jacks"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -216,8 +356,18 @@
         "en": "What were the bowling figures of Jasprit Bumrah, Player of the Match in the T20 World Cup 2026 final?"
       },
       "options": {
-        "hi": ["3/12", "4/22", "5/18", "4/15"],
-        "en": ["3/12", "4/22", "5/18", "4/15"]
+        "hi": [
+          "3/12",
+          "4/22",
+          "5/18",
+          "4/15"
+        ],
+        "en": [
+          "3/12",
+          "4/22",
+          "5/18",
+          "4/15"
+        ]
       },
       "answer": 3,
       "explain": {
@@ -231,8 +381,18 @@
         "en": "What did the RBI repo rate become after the MPC meeting of 7 October 2026?"
       },
       "options": {
-        "hi": ["5.25%", "5.50%", "5.75%", "6.00%"],
-        "en": ["5.25%", "5.50%", "5.75%", "6.00%"]
+        "hi": [
+          "5.25%",
+          "5.50%",
+          "5.75%",
+          "6.00%"
+        ],
+        "en": [
+          "5.25%",
+          "5.50%",
+          "5.75%",
+          "6.00%"
+        ]
       },
       "answer": 1,
       "explain": {
@@ -246,8 +406,18 @@
         "en": "To what did the RBI change its monetary policy stance in the October 2026 policy?"
       },
       "options": {
-        "hi": ["तटस्थ (Neutral)", "उदार (Accommodative)", "संतुलित सख्ती (Calibrated Tightening)", "समायोजन वापसी (Withdrawal of Accommodation)"],
-        "en": ["Neutral", "Accommodative", "Calibrated Tightening", "Withdrawal of Accommodation"]
+        "hi": [
+          "तटस्थ (Neutral)",
+          "उदार (Accommodative)",
+          "संतुलित सख्ती (Calibrated Tightening)",
+          "समायोजन वापसी (Withdrawal of Accommodation)"
+        ],
+        "en": [
+          "Neutral",
+          "Accommodative",
+          "Calibrated Tightening",
+          "Withdrawal of Accommodation"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -261,8 +431,18 @@
         "en": "Who was sworn in as West Bengal Chief Minister after the 2026 election ended TMC's 15-year rule?"
       },
       "options": {
-        "hi": ["दिलीप घोष", "समिक भट्टाचार्य", "शुभेंदु अधिकारी", "सुकांत मजूमदार"],
-        "en": ["Dilip Ghosh", "Samik Bhattacharya", "Suvendu Adhikari", "Sukanta Majumdar"]
+        "hi": [
+          "दिलीप घोष",
+          "समिक भट्टाचार्य",
+          "शुभेंदु अधिकारी",
+          "सुकांत मजूमदार"
+        ],
+        "en": [
+          "Dilip Ghosh",
+          "Samik Bhattacharya",
+          "Suvendu Adhikari",
+          "Sukanta Majumdar"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -276,8 +456,18 @@
         "en": "In October 2026, Ashoke Sen became the first Indian physicist to receive which prestigious medal?"
       },
       "options": {
-        "hi": ["डिराक मेडल", "ऑस्कर क्लेन मेडल", "अबेल पुरस्कार", "फील्ड्स मेडल"],
-        "en": ["Dirac Medal", "Oskar Klein Medal", "Abel Prize", "Fields Medal"]
+        "hi": [
+          "डिराक मेडल",
+          "ऑस्कर क्लेन मेडल",
+          "अबेल पुरस्कार",
+          "फील्ड्स मेडल"
+        ],
+        "en": [
+          "Dirac Medal",
+          "Oskar Klein Medal",
+          "Abel Prize",
+          "Fields Medal"
+        ]
       },
       "answer": 1,
       "explain": {
@@ -291,8 +481,18 @@
         "en": "Who was re-elected President of Brazil for a fourth term in the 25 October 2026 run-off?"
       },
       "options": {
-        "hi": ["फ्लावियो बोल्सोनारो", "जायर बोल्सोनारो", "लुइज़ इनासियो लूला दा सिल्वा", "डिल्मा रूसेफ"],
-        "en": ["Flávio Bolsonaro", "Jair Bolsonaro", "Luiz Inácio Lula da Silva", "Dilma Rousseff"]
+        "hi": [
+          "फ्लावियो बोल्सोनारो",
+          "जायर बोल्सोनारो",
+          "लुइज़ इनासियो लूला दा सिल्वा",
+          "डिल्मा रूसेफ"
+        ],
+        "en": [
+          "Flávio Bolsonaro",
+          "Jair Bolsonaro",
+          "Luiz Inácio Lula da Silva",
+          "Dilma Rousseff"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -306,8 +506,18 @@
         "en": "In which country were the 5th Asian Para Games 2026 (18 to 24 October) held?"
       },
       "options": {
-        "hi": ["जापान", "चीन", "दक्षिण कोरिया", "कतर"],
-        "en": ["Japan", "China", "South Korea", "Qatar"]
+        "hi": [
+          "जापान",
+          "चीन",
+          "दक्षिण कोरिया",
+          "कतर"
+        ],
+        "en": [
+          "Japan",
+          "China",
+          "South Korea",
+          "Qatar"
+        ]
       },
       "answer": 0,
       "explain": {
@@ -321,8 +531,18 @@
         "en": "How many medals in total did India win at the Asian Para Games 2026 to finish 4th?"
       },
       "options": {
-        "hi": ["99", "108", "114", "124"],
-        "en": ["99", "108", "114", "124"]
+        "hi": [
+          "99",
+          "108",
+          "114",
+          "124"
+        ],
+        "en": [
+          "99",
+          "108",
+          "114",
+          "124"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -336,8 +556,18 @@
         "en": "Who released the revised 'Land Warfare Doctrine' at the Army Commanders' Conference?"
       },
       "options": {
-        "hi": ["अमित शाह", "एस. जयशंकर", "जनरल धीरज सेठ", "राजनाथ सिंह"],
-        "en": ["Amit Shah", "S. Jaishankar", "General Dhiraj Seth", "Rajnath Singh"]
+        "hi": [
+          "अमित शाह",
+          "एस. जयशंकर",
+          "जनरल धीरज सेठ",
+          "राजनाथ सिंह"
+        ],
+        "en": [
+          "Amit Shah",
+          "S. Jaishankar",
+          "General Dhiraj Seth",
+          "Rajnath Singh"
+        ]
       },
       "answer": 3,
       "explain": {
@@ -351,8 +581,18 @@
         "en": "Which Indian city will host the 2029 Senior World Weightlifting Championships?"
       },
       "options": {
-        "hi": ["गांधीनगर", "अहमदाबाद", "मुंबई", "नई दिल्ली"],
-        "en": ["Gandhinagar", "Ahmedabad", "Mumbai", "New Delhi"]
+        "hi": [
+          "गांधीनगर",
+          "अहमदाबाद",
+          "मुंबई",
+          "नई दिल्ली"
+        ],
+        "en": [
+          "Gandhinagar",
+          "Ahmedabad",
+          "Mumbai",
+          "New Delhi"
+        ]
       },
       "answer": 1,
       "explain": {
@@ -366,8 +606,18 @@
         "en": "The 'AATAL' laboratory inaugurated at IITM, New Delhi is related to which work?"
       },
       "options": {
-        "hi": ["भूकंप की भविष्यवाणी", "समुद्री धाराओं का अध्ययन", "वायु प्रदूषण के स्रोतों और एरोसोल की विषाक्तता का विश्लेषण", "मिट्टी की जांच"],
-        "en": ["Earthquake prediction", "Study of ocean currents", "Analysing air pollution sources and aerosol toxicity", "Soil testing"]
+        "hi": [
+          "भूकंप की भविष्यवाणी",
+          "समुद्री धाराओं का अध्ययन",
+          "वायु प्रदूषण के स्रोतों और एरोसोल की विषाक्तता का विश्लेषण",
+          "मिट्टी की जांच"
+        ],
+        "en": [
+          "Earthquake prediction",
+          "Study of ocean currents",
+          "Analysing air pollution sources and aerosol toxicity",
+          "Soil testing"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -381,8 +631,18 @@
         "en": "Under the Frontier Nagaland Territorial Authority (FNTA) Bill 2026, how many eastern districts of Nagaland get autonomy?"
       },
       "options": {
-        "hi": ["4", "5", "6", "7"],
-        "en": ["4", "5", "6", "7"]
+        "hi": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "en": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
       },
       "answer": 2,
       "explain": {
@@ -396,8 +656,18 @@
         "en": "Infantry Day (27 October) commemorates the landing of troops at which place in 1947?"
       },
       "options": {
-        "hi": ["जम्मू", "लेह", "बारामुला", "श्रीनगर"],
-        "en": ["Jammu", "Leh", "Baramulla", "Srinagar"]
+        "hi": [
+          "जम्मू",
+          "लेह",
+          "बारामुला",
+          "श्रीनगर"
+        ],
+        "en": [
+          "Jammu",
+          "Leh",
+          "Baramulla",
+          "Srinagar"
+        ]
       },
       "answer": 3,
       "explain": {
@@ -411,8 +681,18 @@
         "en": "Near which city did PM Modi inaugurate the RBI's Data Centre and Cybersecurity Training Institute?"
       },
       "options": {
-        "hi": ["भुवनेश्वर", "वाराणसी", "हैदराबाद", "मुंबई"],
-        "en": ["Bhubaneswar", "Varanasi", "Hyderabad", "Mumbai"]
+        "hi": [
+          "भुवनेश्वर",
+          "वाराणसी",
+          "हैदराबाद",
+          "मुंबई"
+        ],
+        "en": [
+          "Bhubaneswar",
+          "Varanasi",
+          "Hyderabad",
+          "Mumbai"
+        ]
       },
       "answer": 0,
       "explain": {
@@ -670,6 +950,258 @@
       "explain": {
         "hi": "₹7,280 करोड़ की योजना के तहत पांच लाभार्थियों को वार्षिक 5,400 टन दुर्लभ मृदा स्थायी चुंबक क्षमता के लिए आशय पत्र मिले।",
         "en": "Under the Rs 7,280 crore scheme, five beneficiaries received Letters of Intent for 5,400 tonnes of annual rare earth permanent magnet capacity."
+      }
+    }
+  ],
+  "2026-12-31": [
+    {
+      "answer": 1,
+      "explain": {
+        "en": "The Law and Justice Ministry constituted the Commission under the Delimitation Act, 2026; former Supreme Court judge Satish Chandra Sharma is chairperson and the tenure is two years.",
+        "hi": "विधि एवं न्याय मंत्रालय ने परिसीमन अधिनियम, 2026 के तहत आयोग गठित किया; पूर्व सर्वोच्च न्यायालय न्यायाधीश सतीश चंद्र शर्मा अध्यक्ष हैं और आयोग का कार्यकाल दो वर्ष है।"
+      },
+      "options": {
+        "en": [
+          "Gyanesh Kumar",
+          "Justice Satish Chandra Sharma",
+          "Om Birla",
+          "Justice Pankaj Mithal"
+        ],
+        "hi": [
+          "ज्ञानेश कुमार",
+          "न्यायमूर्ति सतीश चंद्र शर्मा",
+          "ओम बिरला",
+          "न्यायमूर्ति पंकज मिथल"
+        ]
+      },
+      "q": {
+        "en": "Who was appointed chairperson of the Delimitation Commission constituted on 30 December 2026?",
+        "hi": "30 दिसंबर 2026 को गठित परिसीमन आयोग (Delimitation Commission) के अध्यक्ष कौन बनाए गए?"
+      }
+    },
+    {
+      "answer": 2,
+      "explain": {
+        "en": "The session ran from 21 to 30 December 2026 with seven sittings, and seven Bills were passed by both Houses.",
+        "hi": "21 से 30 दिसंबर 2026 तक चले सत्र में सात बैठकें हुईं और सात विधेयक दोनों सदनों से पारित हुए।"
+      },
+      "options": {
+        "en": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "hi": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      "q": {
+        "en": "How many Bills were passed by both Houses in Parliament's Winter Session 2026?",
+        "hi": "संसद के शीतकालीन सत्र 2026 में दोनों सदनों द्वारा कुल कितने विधेयक पारित किए गए?"
+      }
+    },
+    {
+      "answer": 0,
+      "explain": {
+        "en": "1990-batch IFS officer Pavan Kapoor succeeded Vikram Misri; his service has been extended until 29 December 2028.",
+        "hi": "1990 बैच के IFS अधिकारी पवन कपूर ने विक्रम मिस्री का स्थान लिया; उनकी सेवा 29 दिसंबर 2028 तक बढ़ाई गई है।"
+      },
+      "options": {
+        "en": [
+          "Pavan Kapoor",
+          "Vikram Misri",
+          "S. Jaishankar",
+          "Ajit Doval"
+        ],
+        "hi": [
+          "पवन कपूर",
+          "विक्रम मिस्री",
+          "एस. जयशंकर",
+          "अजीत डोभाल"
+        ]
+      },
+      "q": {
+        "en": "Who assumed charge as India's Foreign Secretary on 30 December 2026?",
+        "hi": "30 दिसंबर 2026 को भारत के विदेश सचिव का कार्यभार किसने संभाला?"
+      }
+    },
+    {
+      "answer": 2,
+      "explain": {
+        "en": "Senior IRS officer Sunil Kumar Singh will take charge as CBDT Chairman from 1 January 2027, succeeding Ravi Agrawal.",
+        "hi": "वरिष्ठ IRS अधिकारी सुनील कुमार सिंह 1 जनवरी 2027 से CBDT अध्यक्ष का कार्यभार संभालेंगे और रवि अग्रवाल का स्थान लेंगे।"
+      },
+      "options": {
+        "en": [
+          "Ravi Agrawal",
+          "Nitin Gupta",
+          "Sunil Kumar Singh",
+          "Sanjay Kumar Agarwal"
+        ],
+        "hi": [
+          "रवि अग्रवाल",
+          "नितिन गुप्ता",
+          "सुनील कुमार सिंह",
+          "संजय कुमार अग्रवाल"
+        ]
+      },
+      "q": {
+        "en": "Who was appointed the new Chairman of the Central Board of Direct Taxes (CBDT)?",
+        "hi": "केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) के नए अध्यक्ष कौन नियुक्त किए गए?"
+      }
+    },
+    {
+      "answer": 0,
+      "explain": {
+        "en": "Stress tests of 46 banks project GNPA to remain at 1.6% by March 2028 in the baseline scenario; adverse scenarios put it at 2.9% and 3.8%.",
+        "hi": "46 बैंकों के तनाव परीक्षण में आधारभूत परिदृश्य में GNPA मार्च 2028 तक 1.6% रहने का अनुमान है; प्रतिकूल परिदृश्यों में यह 2.9% और 3.8% तक जा सकता है।"
+      },
+      "options": {
+        "en": [
+          "1.6%",
+          "2.9%",
+          "3.8%",
+          "0.4%"
+        ],
+        "hi": [
+          "1.6%",
+          "2.9%",
+          "3.8%",
+          "0.4%"
+        ]
+      },
+      "q": {
+        "en": "According to RBI's Financial Stability Report (December 2026), at what level is banks' gross NPA ratio projected to stay by March 2028 under the baseline scenario?",
+        "hi": "RBI की वित्तीय स्थिरता रिपोर्ट (दिसंबर 2026) के अनुसार आधारभूत परिदृश्य में मार्च 2028 तक बैंकों का सकल NPA अनुपात कितना रहने का अनुमान है?"
+      }
+    },
+    {
+      "answer": 3,
+      "explain": {
+        "en": "Maharashtra received Rs 7,112 crore and Karnataka Rs 3,227 crore, totalling Rs 10,339 crore from the National Disaster Response Fund (NDRF).",
+        "hi": "महाराष्ट्र को ₹7,112 करोड़ और कर्नाटक को ₹3,227 करोड़, कुल ₹10,339 करोड़ की सहायता राष्ट्रीय आपदा मोचन निधि (NDRF) से मंजूर की गई।"
+      },
+      "options": {
+        "en": [
+          "Rs 7,112 crore",
+          "Rs 3,227 crore",
+          "Rs 30,221 crore",
+          "Rs 10,339 crore"
+        ],
+        "hi": [
+          "₹7,112 करोड़",
+          "₹3,227 करोड़",
+          "₹30,221 करोड़",
+          "₹10,339 करोड़"
+        ]
+      },
+      "q": {
+        "en": "How much special NDRF assistance did the Centre approve in total for drought-hit Maharashtra and Karnataka?",
+        "hi": "केंद्र सरकार ने सूखा प्रभावित महाराष्ट्र और कर्नाटक के लिए NDRF से कुल कितनी विशेष सहायता मंजूर की?"
+      }
+    },
+    {
+      "answer": 1,
+      "explain": {
+        "en": "The 23rd Law Commission submitted Report No. 290 on 30 December 2026, proposing a sentencing framework with 35 guidelines and a National Sentencing Council.",
+        "hi": "23वें विधि आयोग ने 30 दिसंबर 2026 को रिपोर्ट संख्या 290 सौंपी, जिसमें 35 दिशानिर्देशों वाला दंड ढांचा और राष्ट्रीय दंड परिषद का प्रस्ताव है।"
+      },
+      "options": {
+        "en": [
+          "Electoral reforms",
+          "Sentencing Policy in India",
+          "Uniform Civil Code",
+          "Cyber crime"
+        ],
+        "hi": [
+          "चुनाव सुधार",
+          "भारत में दंड नीति (Sentencing Policy)",
+          "समान नागरिक संहिता",
+          "साइबर अपराध"
+        ]
+      },
+      "q": {
+        "en": "Law Commission Report No. 290 deals with which subject?",
+        "hi": "विधि आयोग की रिपोर्ट संख्या 290 किस विषय पर है?"
+      }
+    },
+    {
+      "answer": 2,
+      "explain": {
+        "en": "KABIL began drilling in Argentina's Catamarca Province across five lithium blocks (about 15,703 hectares); it is India's first overseas lithium exploration project.",
+        "hi": "KABIL ने अर्जेंटीना के कैटामार्का प्रांत में पांच लिथियम ब्लॉकों (लगभग 15,703 हेक्टेयर) में ड्रिलिंग शुरू की; यह विदेश में भारत का पहला लिथियम अन्वेषण प्रोजेक्ट है।"
+      },
+      "options": {
+        "en": [
+          "Australia",
+          "Chile",
+          "Argentina",
+          "Bolivia"
+        ],
+        "hi": [
+          "ऑस्ट्रेलिया",
+          "चिली",
+          "अर्जेंटीना",
+          "बोलीविया"
+        ]
+      },
+      "q": {
+        "en": "In which country did India's KABIL begin lithium drilling in December 2026?",
+        "hi": "भारत की कंपनी KABIL ने दिसंबर 2026 में किस देश में लिथियम ड्रिलिंग शुरू की?"
+      }
+    },
+    {
+      "answer": 1,
+      "explain": {
+        "en": "The agreement signed on 28 December 2026 provides a $139.546 million loan for the Puducherry Integrated Urban Livability Improvement Project.",
+        "hi": "28 दिसंबर 2026 को हुए समझौते के तहत $139.546 मिलियन का ऋण पुदुचेरी एकीकृत शहरी जीवन-योग्यता सुधार परियोजना के लिए है।"
+      },
+      "options": {
+        "en": [
+          "$50 million",
+          "$139.546 million",
+          "$100 million",
+          "$200 million"
+        ],
+        "hi": [
+          "$50 मिलियन",
+          "$139.546 मिलियन",
+          "$100 मिलियन",
+          "$200 मिलियन"
+        ]
+      },
+      "q": {
+        "en": "For how much loan did India and ADB sign an agreement to improve water supply and sanitation in Puducherry?",
+        "hi": "भारत और ADB ने पुदुचेरी में जल आपूर्ति व स्वच्छता सुधार के लिए कितने ऋण का समझौता किया?"
+      }
+    },
+    {
+      "answer": 0,
+      "explain": {
+        "en": "The government extended the FAST-DS 2026 declaration deadline by a month to 31 January 2027; by 29 December over 36,000 taxpayers had declared foreign assets worth over Rs 22,000 crore.",
+        "hi": "सरकार ने FAST-DS 2026 के तहत घोषणा की अंतिम तिथि एक माह बढ़ाकर 31 जनवरी 2027 कर दी; 29 दिसंबर तक 36,000 से अधिक करदाताओं ने ₹22,000 करोड़ से अधिक की विदेशी संपत्ति घोषित की थी।"
+      },
+      "options": {
+        "en": [
+          "31 January 2027",
+          "31 December 2026",
+          "15 January 2027",
+          "28 February 2027"
+        ],
+        "hi": [
+          "31 जनवरी 2027",
+          "31 दिसंबर 2026",
+          "15 जनवरी 2027",
+          "28 फरवरी 2027"
+        ]
+      },
+      "q": {
+        "en": "The deadline for the foreign asset disclosure scheme FAST-DS 2026 was extended to which date?",
+        "hi": "विदेशी संपत्ति घोषणा योजना FAST-DS 2026 की अंतिम तिथि बढ़ाकर कब तक कर दी गई?"
       }
     }
   ]
