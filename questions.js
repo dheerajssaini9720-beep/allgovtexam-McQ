@@ -3,6 +3,15 @@ const examQuestions = {
     upPolice: {
 
         generalKnowledge: [
+          { questionHindi: "जापान की मुद्रा क्या है?", questionEnglish: "What is the currency of Japan?", optionsHindi: ["युआन", "येन", "वॉन", "रिंगित"], optionsEnglish: ["Yuan", "Yen", "Won", "Ringgit"], answer: "येन" },
+{ questionHindi: "भारतीय संविधान का कौन-सा अनुच्छेद जीवन और व्यक्तिगत स्वतंत्रता का अधिकार देता है?", questionEnglish: "Which Article of the Indian Constitution gives the right to life and personal liberty?", optionsHindi: ["अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32", "अनुच्छेद 370"], optionsEnglish: ["Article 19", "Article 21", "Article 32", "Article 370"], answer: "अनुच्छेद 21" },
+{ questionHindi: "किस विटामिन की कमी से रतौंधी (night blindness) होती है?", questionEnglish: "Deficiency of which vitamin causes night blindness?", optionsHindi: ["विटामिन A", "विटामिन B12", "विटामिन C", "विटामिन D"], optionsEnglish: ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"], answer: "विटामिन A" },
+{ questionHindi: "15 का 20% कितना होता है?", questionEnglish: "What is 20% of 15?", optionsHindi: ["2", "3", "4", "5"], optionsEnglish: ["2", "3", "4", "5"], answer: "3" },
+{ questionHindi: "गंगा नदी का उद्गम कहाँ से होता है?", questionEnglish: "Where does the river Ganga originate?", optionsHindi: ["यमुनोत्री", "गंगोत्री ग्लेशियर", "मानसरोवर", "अमरकंटक"], optionsEnglish: ["Yamunotri", "Gangotri Glacier", "Mansarovar", "Amarkantak"], answer: "गंगोत्री ग्लेशियर" },
+{ questionHindi: "कंप्यूटर का 'मस्तिष्क' किसे कहा जाता है?", questionEnglish: "Which part is called the 'brain' of the computer?", optionsHindi: ["RAM", "हार्ड डिस्क", "CPU", "मॉनिटर"], optionsEnglish: ["RAM", "Hard disk", "CPU", "Monitor"], answer: "CPU" },
+{ questionHindi: "कौन-सा ग्रह 'लाल ग्रह' कहलाता है?", questionEnglish: "Which planet is called the 'Red Planet'?", optionsHindi: ["शुक्र", "मंगल", "बृहस्पति", "बुध"], optionsEnglish: ["Venus", "Mars", "Jupiter", "Mercury"], answer: "मंगल" },
+{ questionHindi: "'सत्यमेव जयते' किस उपनिषद से लिया गया है?", questionEnglish: "'Satyameva Jayate' is taken from which Upanishad?", optionsHindi: ["कठ", "मुण्डक", "छान्दोग्य", "केन"], optionsEnglish: ["Katha", "Mundaka", "Chandogya", "Kena"], answer: "मुण्डक" },
+{ questionHindi: "यदि एक ट्रेन 60 किमी/घंटा की गति से चलती है, तो 2.5 घंटे में कितनी दूरी तय करेगी?", questionEnglish: "If a train runs at 60 km/h, how far will it go in 2.5 hours?", optionsHindi: ["120 किमी", "140 किमी", "150 किमी", "180 किमी"], optionsEnglish: ["120 km", "140 km", "150 km", "180 km"], answer: "150 किमी" },
       
 
 

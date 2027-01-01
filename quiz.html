@@ -86,7 +86,20 @@
   <h1><span class="live"></span><span id="title">Daily Quiz</span></h1>
   <div class="date" id="dateText"></div>
   <div class="card" id="box"><div class="msg" id="loading">Loading...</div></div>
+  <div class="share-quiz" style="margin:16px 0;text-align:center;">
+    <p style="margin:0 0 8px;">Aaj ka Daily Quiz doston ke saath share karo / Share today's Daily Quiz with friends</p>
+    <a id="whatsappShareBtn" href="#" target="_blank" rel="noopener" style="display:inline-block;padding:10px 18px;border-radius:8px;background:#25D366;color:#fff;text-decoration:none;font-weight:600;">WhatsApp par share karo</a>
+  </div>
 </main>
+<script>
+  (function () {
+    var btn = document.getElementById('whatsappShareBtn');
+    if (!btn) return;
+    var today = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+    var text = 'Aaj ka Daily Quiz (' + today + ') - 10 Current Affairs MCQ Hindi + English me. Try karo: ' + window.location.href;
+    btn.href = 'https://wa.me/?text=' + encodeURIComponent(text);
+  })();
+</script>
 
 <script>
 /* ---------- Common settings (same keys can be reused on index.html) ---------- */

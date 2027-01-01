@@ -1,1208 +1,1460 @@
 {
-  "2026-10-30": [
-    {
-      "q": {
-        "hi": "20वें एशियाई खेल 2026 (19 सितंबर – 4 अक्टूबर) की मेज़बानी किस शहर ने की?",
-        "en": "Which city hosted the 20th Asian Games 2026 (19 September – 4 October)?"
-      },
-      "options": {
-        "hi": [
-          "हांगझोऊ (चीन)",
-          "जकार्ता (इंडोनेशिया)",
-          "इंचियोन (दक्षिण कोरिया)",
-          "आइची-नागोया (जापान)"
-        ],
-        "en": [
-          "Hangzhou (China)",
-          "Jakarta (Indonesia)",
-          "Incheon (South Korea)",
-          "Aichi-Nagoya (Japan)"
-        ]
-      },
-      "answer": 3,
-      "explain": {
-        "hi": "20वें एशियाई खेल जापान के आइची प्रान्त और नागोया शहर में 19 सितंबर से 4 अक्टूबर 2026 तक हुए। इनमें लगभग 500 भारतीय खिलाड़ियों ने हिस्सा लिया।",
-        "en": "The 20th Asian Games were held in Aichi Prefecture and Nagoya, Japan, from 19 September to 4 October 2026. India sent around 500 athletes."
-      }
-    },
-    {
-      "q": {
-        "hi": "एशियाई खेल 2026 में भारत ने कुल कितने पदक जीते और पदक तालिका में कौन सा स्थान पाया?",
-        "en": "How many medals did India win in total at the Asian Games 2026, and what rank did it get?"
-      },
-      "options": {
-        "hi": [
-          "70 पदक, 5वाँ स्थान",
-          "85 पदक, चौथा स्थान",
-          "99 पदक, तीसरा स्थान",
-          "106 पदक, चौथा स्थान"
-        ],
-        "en": [
-          "70 medals, 5th place",
-          "85 medals, 4th place",
-          "99 medals, 3rd place",
-          "106 medals, 4th place"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "भारत ने 21 स्वर्ण, 27 रजत और 37 कांस्य यानी कुल 85 पदक जीते और चौथे स्थान पर रहा। चीन (341 पदक) पहले और जापान (269) दूसरे स्थान पर रहा। यह हांगझोऊ की तुलना में कम रहा, लेकिन जकार्ता 2018 के 70 पदकों से ज़्यादा है।",
-        "en": "India won 21 gold, 27 silver and 37 bronze, 85 in total, and finished 4th. China (341 medals) was first and Japan (269) second. It was lower than Hangzhou but higher than the 70 medals at Jakarta 2018."
-      }
-    },
-    {
-      "q": {
-        "hi": "एशियाई खेल 2026 के हॉकी फाइनल में भारतीय पुरुष टीम ने किसे 5-1 से हराकर खिताब बरकरार रखा?",
-        "en": "Whom did the Indian men's hockey team beat 5-1 in the Asian Games 2026 final to retain the title?"
-      },
-      "options": {
-        "hi": [
-          "पाकिस्तान",
-          "जापान",
-          "मलेशिया",
-          "दक्षिण कोरिया"
-        ],
-        "en": [
-          "Pakistan",
-          "Japan",
-          "Malaysia",
-          "South Korea"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "भारतीय पुरुष हॉकी टीम ने फाइनल में मलेशिया को 5-1 से हराया। यह भारत का 21वाँ और आखिरी स्वर्ण पदक था। महिला हॉकी टीम ने भी 44 साल बाद एशियाई खेलों का स्वर्ण जीता।",
-        "en": "The Indian men's hockey team beat Malaysia 5-1 in the final. It was India's 21st and last gold of the Games. The women's hockey team also won Asian Games gold after a 44-year wait."
-      }
-    },
-    {
-      "q": {
-        "hi": "एशियाई खेल 2026 में बॉक्सिंग का स्वर्ण जीतकर मैरी कॉम के बाद ऐसा करने वाली दूसरी भारतीय महिला मुक्केबाज़ कौन बनीं?",
-        "en": "Who became only the second Indian woman boxer after Mary Kom to win an Asian Games gold, at the 2026 edition?"
-      },
-      "options": {
-        "hi": [
-          "लवलीना बोरगोहेन",
-          "निकहत ज़रीन",
-          "नीतू घनघस",
-          "मंजू रानी"
-        ],
-        "en": [
-          "Lovlina Borgohain",
-          "Nikhat Zareen",
-          "Nitu Ghanghas",
-          "Manju Rani"
-        ]
-      },
-      "answer": 0,
-      "explain": {
-        "hi": "लवलीना बोरगोहेन ने स्वर्ण जीता और मैरी कॉम (2014 इंचियोन) के बाद एशियाई खेलों में बॉक्सिंग स्वर्ण जीतने वाली दूसरी भारतीय महिला बनीं। भारत ने इन खेलों में बॉक्सिंग के तीन खिताब जीते।",
-        "en": "Lovlina Borgohain won gold and became the second Indian woman after Mary Kom (Incheon 2014) to win an Asian Games boxing gold. India won three boxing titles at these Games."
-      }
-    },
-    {
-      "q": {
-        "hi": "नोबेल पुरस्कार 2026 (चिकित्सा/फिजियोलॉजी) किस खोज के लिए दिया गया?",
-        "en": "For which discovery was the Nobel Prize 2026 in Physiology or Medicine awarded?"
-      },
-      "options": {
-        "hi": [
-          "mRNA वैक्सीन तकनीक",
-          "CRISPR जीन एडिटिंग",
-          "प्रकाश-नियंत्रित आयन चैनल और ऑप्टोजेनेटिक्स",
-          "GLP-1 दवाएँ"
-        ],
-        "en": [
-          "mRNA vaccine technology",
-          "CRISPR gene editing",
-          "Light-gated ion channels and optogenetics",
-          "GLP-1 drugs"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "यह पुरस्कार कार्ल डाइसेरोथ, पीटर हेगमैन और जॉर्ज नागेल को प्रकाश-नियंत्रित आयन चैनलों और ऑप्टोजेनेटिक्स की खोज के लिए मिला। इस तकनीक से प्रकाश द्वारा न्यूरॉन्स को नियंत्रित किया जाता है।",
-        "en": "Karl Deisseroth, Peter Hegemann and Georg Nagel won for discoveries on light-gated ion channels and optogenetics, a technique that controls neurons using light."
-      }
-    },
-    {
-      "q": {
-        "hi": "नोबेल भौतिकी पुरस्कार 2026, IceCube न्यूट्रिनो ऑब्ज़र्वेटरी में योगदान के लिए किसे दिया गया?",
-        "en": "Who won the Nobel Prize in Physics 2026 for contributions to the IceCube Neutrino Observatory?"
-      },
-      "options": {
-        "hi": [
-          "फ्रांसिस हैल्ज़ेन",
-          "ऐन ल'ह्यूलियर",
-          "रोजर पेनरोज़",
-          "सॉल पर्लमटर"
-        ],
-        "en": [
-          "Francis Halzen",
-          "Anne L'Huillier",
-          "Roger Penrose",
-          "Saul Perlmutter"
-        ]
-      },
-      "answer": 0,
-      "explain": {
-        "hi": "फ्रांसिस हैल्ज़ेन को IceCube न्यूट्रिनो ऑब्ज़र्वेटरी में निर्णायक योगदान और खगोलीय स्रोतों से आने वाले उच्च-ऊर्जा न्यूट्रिनो की खोज के लिए पुरस्कार मिला।",
-        "en": "Francis Halzen was honoured for his decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin."
-      }
-    },
-    {
-      "q": {
-        "hi": "नोबेल रसायन पुरस्कार 2026 हेनरी कागन और केन्सो सोई को किस क्षेत्र में योगदान के लिए मिला?",
-        "en": "Henri B. Kagan and Kenso Soai won the Nobel Prize in Chemistry 2026 for work in which area?"
-      },
-      "options": {
-        "hi": [
-          "मेटल-ऑर्गेनिक फ्रेमवर्क",
-          "क्लिक केमिस्ट्री",
-          "प्रोटीन डिज़ाइन",
-          "असममित कार्बनिक संश्लेषण"
-        ],
-        "en": [
-          "Metal-organic frameworks",
-          "Click chemistry",
-          "Protein design",
-          "Asymmetric organic synthesis"
-        ]
-      },
-      "answer": 3,
-      "explain": {
-        "hi": "2026 का रसायन नोबेल असममित कार्बनिक संश्लेषण (asymmetric organic synthesis) के लिए हेनरी बी. कागन और केन्सो सोई को दिया गया।",
-        "en": "The 2026 Chemistry Nobel went to Henri B. Kagan and Kenso Soai for asymmetric organic synthesis."
-      }
-    },
-    {
-      "q": {
-        "hi": "नोबेल साहित्य पुरस्कार 2026 किसे मिला?",
-        "en": "Who won the Nobel Prize in Literature 2026?"
-      },
-      "options": {
-        "hi": [
-          "हान कांग",
-          "ऐन कार्सन",
-          "योन फ़ॉसे",
-          "लुईस ग्लिक"
-        ],
-        "en": [
-          "Han Kang",
-          "Anne Carson",
-          "Jon Fosse",
-          "Louise Glück"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "कनाडाई लेखिका ऐन कार्सन को 2026 का साहित्य नोबेल मिला। उनका लेखन कविता, गद्य, अनुवाद, आलोचना और शास्त्रीय विद्वत्ता को जोड़ता है।",
-        "en": "Canadian writer Anne Carson won the 2026 Nobel Prize in Literature. Her work combines poetry, prose, translation, criticism and classical scholarship."
-      }
-    },
-    {
-      "q": {
-        "hi": "नोबेल शांति पुरस्कार 2026 भारतीय मूल की किस न्यायविद् को मिला?",
-        "en": "Which Indian-origin jurist won the Nobel Peace Prize 2026?"
-      },
-      "options": {
-        "hi": [
-          "नरगिस मोहम्मदी",
-          "मारिया कोरिना मचाडो",
-          "नवनीतम 'नवी' पिल्लै",
-          "अबी अहमद"
-        ],
-        "en": [
-          "Narges Mohammadi",
-          "María Corina Machado",
-          "Navanethem 'Navi' Pillay",
-          "Abiy Ahmed"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "नवनीतम 'नवी' पिल्लै को शांति और अंतरराष्ट्रीय कानून को बढ़ावा देने के प्रयासों के लिए 9 अक्टूबर 2026 को शांति नोबेल दिया गया। वे भारतीय मूल की हैं।",
-        "en": "Navanethem 'Navi' Pillay was awarded the Peace Prize on 9 October 2026 for her efforts to promote peace and international law. She is of Indian origin."
-      }
-    },
-    {
-      "q": {
-        "hi": "2026 में प्रत्येक नोबेल पुरस्कार की राशि कितनी रही?",
-        "en": "What was the prize money for each Nobel Prize category in 2026?"
-      },
-      "options": {
-        "hi": [
-          "9 मिलियन स्वीडिश क्रोना",
-          "10 मिलियन स्वीडिश क्रोना",
-          "11 मिलियन स्वीडिश क्रोना",
-          "12 मिलियन स्वीडिश क्रोना"
-        ],
-        "en": [
-          "9 million SEK",
-          "10 million SEK",
-          "11 million SEK",
-          "12 million SEK"
-        ]
-      },
-      "answer": 3,
-      "explain": {
-        "hi": "2026 में पुरस्कार राशि बढ़ाकर 12 मिलियन स्वीडिश क्रोना (लगभग 1.2 मिलियन डॉलर) की गई, जो 2025 में 11 मिलियन थी। पुरस्कार समारोह 10 दिसंबर को होता है।",
-        "en": "The prize money was raised to 12 million SEK (about $1.2 million) from 11 million in 2025. The award ceremony is held on 10 December."
-      }
-    },
-    {
-      "q": {
-        "hi": "FIFA विश्व कप 2026 का फाइनल किसने जीता?",
-        "en": "Who won the FIFA World Cup 2026 final?"
-      },
-      "options": {
-        "hi": [
-          "अर्जेंटीना",
-          "फ्रांस",
-          "स्पेन",
-          "इंग्लैंड"
-        ],
-        "en": [
-          "Argentina",
-          "France",
-          "Spain",
-          "England"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "स्पेन ने 19 जुलाई 2026 को न्यूयॉर्क न्यू जर्सी स्टेडियम में अर्जेंटीना को अतिरिक्त समय में 1-0 से हराकर दूसरी बार विश्व कप जीता। विजयी गोल फेरान टोरेस ने किया।",
-        "en": "Spain beat Argentina 1-0 after extra time at New York New Jersey Stadium on 19 July 2026 to win their second World Cup. Ferran Torres scored the winner."
-      }
-    },
-    {
-      "q": {
-        "hi": "FIFA विश्व कप 2026 में सर्वश्रेष्ठ खिलाड़ी का गोल्डन बॉल किसे मिला?",
-        "en": "Who won the Golden Ball (best player) at the FIFA World Cup 2026?"
-      },
-      "options": {
-        "hi": [
-          "लियोनेल मेसी",
-          "रोड्री",
-          "किलियन एम्बाप्पे",
-          "जूड बेलिंगहैम"
-        ],
-        "en": [
-          "Lionel Messi",
-          "Rodri",
-          "Kylian Mbappé",
-          "Jude Bellingham"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "स्पेन के कप्तान रोड्री को गोल्डन बॉल मिला। मेसी को सिल्वर बॉल और एम्बाप्पे को ब्रॉन्ज़ बॉल मिला। एम्बाप्पे ने 10 गोल के साथ दूसरी बार गोल्डन बूट जीता।",
-        "en": "Spain captain Rodri won the Golden Ball. Messi took the Silver Ball and Mbappé the Bronze Ball. Mbappé won the Golden Boot for a second time with 10 goals."
-      }
-    },
-    {
-      "q": {
-        "hi": "ICC पुरुष T20 विश्व कप 2026 के फाइनल (अहमदाबाद) में भारत ने न्यूज़ीलैंड को कितने रनों से हराया?",
-        "en": "By how many runs did India beat New Zealand in the ICC Men's T20 World Cup 2026 final at Ahmedabad?"
-      },
-      "options": {
-        "hi": [
-          "86 रन",
-          "96 रन",
-          "105 रन",
-          "118 रन"
-        ],
-        "en": [
-          "86 runs",
-          "96 runs",
-          "105 runs",
-          "118 runs"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "भारत ने 8 मार्च 2026 को 255/5 बनाकर न्यूज़ीलैंड को 159 पर ऑल आउट किया और 96 रन से जीत दर्ज की। भारत तीन T20 विश्व कप जीतने वाली पहली टीम, खिताब बचाने वाली पहली टीम और घरेलू ज़मीन पर जीतने वाली पहली टीम बनी। कप्तान सूर्यकुमार यादव थे।",
-        "en": "On 8 March 2026 India made 255/5 and bowled New Zealand out for 159 to win by 96 runs. India became the first team to win three T20 World Cups, the first to defend the title and the first to win it at home. Suryakumar Yadav was captain."
-      }
-    },
-    {
-      "q": {
-        "hi": "T20 विश्व कप 2026 में 'प्लेयर ऑफ़ द टूर्नामेंट' कौन चुना गया?",
-        "en": "Who was named Player of the Tournament at the T20 World Cup 2026?"
-      },
-      "options": {
-        "hi": [
-          "जसप्रीत बुमराह",
-          "साहिबज़ादा फ़रहान",
-          "संजू सैमसन",
-          "विल जैक्स"
-        ],
-        "en": [
-          "Jasprit Bumrah",
-          "Sahibzada Farhan",
-          "Sanju Samson",
-          "Will Jacks"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "संजू सैमसन ने लगभग 199 की स्ट्राइक रेट से 321 रन बनाए और 'प्लेयर ऑफ़ द टूर्नामेंट' बने। सबसे ज़्यादा रन पाकिस्तान के साहिबज़ादा फ़रहान (383) ने बनाए।",
-        "en": "Sanju Samson scored 321 runs at a strike rate of nearly 199 and was named Player of the Tournament. Pakistan's Sahibzada Farhan scored the most runs (383)."
-      }
-    },
-    {
-      "q": {
-        "hi": "T20 विश्व कप 2026 के फाइनल में 'प्लेयर ऑफ़ द मैच' जसप्रीत बुमराह के गेंदबाज़ी आँकड़े क्या थे?",
-        "en": "What were the bowling figures of Jasprit Bumrah, Player of the Match in the T20 World Cup 2026 final?"
-      },
-      "options": {
-        "hi": [
-          "3/12",
-          "4/22",
-          "5/18",
-          "4/15"
-        ],
-        "en": [
-          "3/12",
-          "4/22",
-          "5/18",
-          "4/15"
-        ]
-      },
-      "answer": 3,
-      "explain": {
-        "hi": "बुमराह ने 4 ओवर में 15 रन देकर 4 विकेट लिए और वे फाइनल के प्लेयर ऑफ़ द मैच बने। वे 14 विकेट के साथ टूर्नामेंट के संयुक्त सर्वाधिक विकेट लेने वाले गेंदबाज़ भी रहे।",
-        "en": "Bumrah took 4 wickets for 15 runs in 4 overs and was Player of the Match in the final. He also finished as the joint-leading wicket-taker with 14 wickets."
-      }
-    },
-    {
-      "q": {
-        "hi": "7 अक्टूबर 2026 की MPC बैठक के बाद RBI की रेपो दर कितनी हो गई?",
-        "en": "What did the RBI repo rate become after the MPC meeting of 7 October 2026?"
-      },
-      "options": {
-        "hi": [
-          "5.25%",
-          "5.50%",
-          "5.75%",
-          "6.00%"
-        ],
-        "en": [
-          "5.25%",
-          "5.50%",
-          "5.75%",
-          "6.00%"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "MPC ने सर्वसम्मति से रेपो दर 25 आधार अंक बढ़ाकर 5.25% से 5.50% की। यह लगभग तीन साल में पहली बढ़ोतरी है। SDF दर 5.25% और MSF व बैंक दर 5.75% हैं। अगली MPC बैठक 2-4 दिसंबर 2026 को है।",
-        "en": "The MPC unanimously raised the repo rate by 25 bps from 5.25% to 5.50%, the first hike in nearly three years. SDF is 5.25% and MSF and Bank Rate are 5.75%. The next MPC meeting is on 2-4 December 2026."
-      }
-    },
-    {
-      "q": {
-        "hi": "अक्टूबर 2026 की मौद्रिक नीति में RBI ने अपना रुख (stance) किसमें बदला?",
-        "en": "To what did the RBI change its monetary policy stance in the October 2026 policy?"
-      },
-      "options": {
-        "hi": [
-          "तटस्थ (Neutral)",
-          "उदार (Accommodative)",
-          "संतुलित सख्ती (Calibrated Tightening)",
-          "समायोजन वापसी (Withdrawal of Accommodation)"
-        ],
-        "en": [
-          "Neutral",
-          "Accommodative",
-          "Calibrated Tightening",
-          "Withdrawal of Accommodation"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "RBI गवर्नर संजय मल्होत्रा ने रुख 'तटस्थ' से बदलकर 'संतुलित सख्ती' कर दिया, जिसका मतलब है कि निकट भविष्य में दर कटौती की संभावना नहीं है। RBI ने FY27 के लिए GDP वृद्धि 7.1% और CPI मुद्रास्फीति 5.2% का अनुमान रखा है।",
-        "en": "Governor Sanjay Malhotra shifted the stance from 'neutral' to 'calibrated tightening', meaning near-term rate cuts are off the table. RBI projects FY27 GDP growth at 7.1% and CPI inflation at 5.2%."
-      }
-    },
-    {
-      "q": {
-        "hi": "2026 के विधानसभा चुनाव में TMC का 15 साल का शासन खत्म होने के बाद पश्चिम बंगाल के मुख्यमंत्री के रूप में किसने शपथ ली?",
-        "en": "Who was sworn in as West Bengal Chief Minister after the 2026 election ended TMC's 15-year rule?"
-      },
-      "options": {
-        "hi": [
-          "दिलीप घोष",
-          "समिक भट्टाचार्य",
-          "शुभेंदु अधिकारी",
-          "सुकांत मजूमदार"
-        ],
-        "en": [
-          "Dilip Ghosh",
-          "Samik Bhattacharya",
-          "Suvendu Adhikari",
-          "Sukanta Majumdar"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "9 मई 2026 को शुभेंदु अधिकारी ने कोलकाता के ब्रिगेड परेड ग्राउंड में पश्चिम बंगाल के पहले भाजपा मुख्यमंत्री के रूप में शपथ ली। भाजपा ने 294 में से 207 सीटें जीतीं और TMC 80 सीटों पर सिमट गई।",
-        "en": "Suvendu Adhikari was sworn in on 9 May 2026 at Brigade Parade Ground, Kolkata, as West Bengal's first BJP Chief Minister. The BJP won 207 of 294 seats while the TMC was reduced to 80."
-      }
-    },
-    {
-      "q": {
-        "hi": "अक्टूबर 2026 में अशोक सेन किस प्रतिष्ठित पदक को पाने वाले पहले भारतीय भौतिकविद् बने?",
-        "en": "In October 2026, Ashoke Sen became the first Indian physicist to receive which prestigious medal?"
-      },
-      "options": {
-        "hi": [
-          "डिराक मेडल",
-          "ऑस्कर क्लेन मेडल",
-          "अबेल पुरस्कार",
-          "फील्ड्स मेडल"
-        ],
-        "en": [
-          "Dirac Medal",
-          "Oskar Klein Medal",
-          "Abel Prize",
-          "Fields Medal"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "उन्हें स्ट्रिंग थ्योरी में योगदान के लिए ऑस्कर क्लेन मेडल 2026 मिला। यह पदक स्टॉकहोम विश्वविद्यालय और रॉयल स्वीडिश एकेडमी की नोबेल भौतिकी समिति देती है।",
-        "en": "He received the Oskar Klein Medal 2026 for his work in string theory. The medal is awarded by Stockholm University and the Nobel Committee for Physics of the Royal Swedish Academy."
-      }
-    },
-    {
-      "q": {
-        "hi": "25 अक्टूबर 2026 के रन-ऑफ चुनाव में कौन चौथी बार ब्राज़ील का राष्ट्रपति चुना गया?",
-        "en": "Who was re-elected President of Brazil for a fourth term in the 25 October 2026 run-off?"
-      },
-      "options": {
-        "hi": [
-          "फ्लावियो बोल्सोनारो",
-          "जायर बोल्सोनारो",
-          "लुइज़ इनासियो लूला दा सिल्वा",
-          "डिल्मा रूसेफ"
-        ],
-        "en": [
-          "Flávio Bolsonaro",
-          "Jair Bolsonaro",
-          "Luiz Inácio Lula da Silva",
-          "Dilma Rousseff"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "लूला को लगभग 51.79% वोट मिले और फ्लावियो बोल्सोनारो को 48.21%। वे 5 जनवरी 2027 को शपथ लेंगे।",
-        "en": "Lula won about 51.79% of the vote against Flávio Bolsonaro's 48.21%. He is set to be sworn in on 5 January 2027."
-      }
-    },
-    {
-      "q": {
-        "hi": "5वें एशियाई पैरा खेल 2026 (18 से 24 अक्टूबर) किस देश में हुए?",
-        "en": "In which country were the 5th Asian Para Games 2026 (18 to 24 October) held?"
-      },
-      "options": {
-        "hi": [
-          "जापान",
-          "चीन",
-          "दक्षिण कोरिया",
-          "कतर"
-        ],
-        "en": [
-          "Japan",
-          "China",
-          "South Korea",
-          "Qatar"
-        ]
-      },
-      "answer": 0,
-      "explain": {
-        "hi": "खेल जापान के आइची और नागोया में हुए। अगले एशियाई पैरा खेल 2030 में दोहा (कतर) में होंगे।",
-        "en": "The Games were held in Aichi and Nagoya, Japan. The next Asian Para Games in 2030 will be hosted by Doha, Qatar."
-      }
-    },
-    {
-      "q": {
-        "hi": "एशियाई पैरा खेल 2026 में भारत ने कुल कितने पदक जीते और चौथा स्थान पाया?",
-        "en": "How many medals in total did India win at the Asian Para Games 2026 to finish 4th?"
-      },
-      "options": {
-        "hi": [
-          "99",
-          "108",
-          "114",
-          "124"
-        ],
-        "en": [
-          "99",
-          "108",
-          "114",
-          "124"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "भारत ने 30 स्वर्ण, 35 रजत और 49 कांस्य यानी कुल 114 पदक जीते। यह भारत का अब तक का सर्वश्रेष्ठ प्रदर्शन है (पिछली बार 2023 में 111 पदक)। चीन पहले स्थान पर रहा।",
-        "en": "India won 30 gold, 35 silver and 49 bronze, 114 in total, its best-ever haul (previous best was 111 in 2023). China topped the table."
-      }
-    },
-    {
-      "q": {
-        "hi": "आर्मी कमांडर्स कॉन्फ्रेंस में संशोधित 'लैंड वारफेयर डॉक्ट्रिन' किसने जारी की?",
-        "en": "Who released the revised 'Land Warfare Doctrine' at the Army Commanders' Conference?"
-      },
-      "options": {
-        "hi": [
-          "अमित शाह",
-          "एस. जयशंकर",
-          "जनरल धीरज सेठ",
-          "राजनाथ सिंह"
-        ],
-        "en": [
-          "Amit Shah",
-          "S. Jaishankar",
-          "General Dhiraj Seth",
-          "Rajnath Singh"
-        ]
-      },
-      "answer": 3,
-      "explain": {
-        "hi": "रक्षा मंत्री राजनाथ सिंह ने इसे जारी किया। यह दिसंबर 2018 की डॉक्ट्रिन की जगह लेती है और इसमें ड्रोन, AI और मल्टी-डोमेन ऑपरेशन्स शामिल हैं। सम्मेलन की अध्यक्षता सेना प्रमुख जनरल धीरज सेठ ने की।",
-        "en": "Defence Minister Rajnath Singh released it. It replaces the December 2018 doctrine and covers drones, AI and multi-domain operations. The conference was chaired by Army Chief General Dhiraj Seth."
-      }
-    },
-    {
-      "q": {
-        "hi": "2029 की सीनियर वर्ल्ड वेटलिफ्टिंग चैंपियनशिप की मेज़बानी कौन-सा भारतीय शहर करेगा?",
-        "en": "Which Indian city will host the 2029 Senior World Weightlifting Championships?"
-      },
-      "options": {
-        "hi": [
-          "गांधीनगर",
-          "अहमदाबाद",
-          "मुंबई",
-          "नई दिल्ली"
-        ],
-        "en": [
-          "Gandhinagar",
-          "Ahmedabad",
-          "Mumbai",
-          "New Delhi"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "IWF ने अहमदाबाद को चुना। भारत पहली बार सीनियर वर्ल्ड वेटलिफ्टिंग चैंपियनशिप की मेज़बानी करेगा। अहमदाबाद 2030 राष्ट्रमंडल खेलों की भी मेज़बानी करेगा।",
-        "en": "The IWF picked Ahmedabad, so India will host the senior event for the first time. Ahmedabad is also scheduled to host the 2030 Commonwealth Games."
-      }
-    },
-    {
-      "q": {
-        "hi": "IITM, नई दिल्ली में उद्घाटित 'AATAL' प्रयोगशाला किस काम से जुड़ी है?",
-        "en": "The 'AATAL' laboratory inaugurated at IITM, New Delhi is related to which work?"
-      },
-      "options": {
-        "hi": [
-          "भूकंप की भविष्यवाणी",
-          "समुद्री धाराओं का अध्ययन",
-          "वायु प्रदूषण के स्रोतों और एरोसोल की विषाक्तता का विश्लेषण",
-          "मिट्टी की जांच"
-        ],
-        "en": [
-          "Earthquake prediction",
-          "Study of ocean currents",
-          "Analysing air pollution sources and aerosol toxicity",
-          "Soil testing"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "AATAL यानी वायुमंडलीय रसायन और एरोसोल विषाक्तता विश्लेषण प्रयोगशाला। इसका उद्घाटन डॉ. जितेंद्र सिंह ने किया और यह मिशन मौसम के तहत बनी है।",
-        "en": "AATAL stands for Atmospheric Chemistry and Aerosol Toxicity Analysis Laboratory. It was inaugurated by Dr Jitendra Singh and was set up under Mission Mausam."
-      }
-    },
-    {
-      "q": {
-        "hi": "फ्रंटियर नागालैंड टेरिटोरियल अथॉरिटी (FNTA) बिल 2026 के तहत नागालैंड के कितने पूर्वी जिलों को स्वायत्तता मिलेगी?",
-        "en": "Under the Frontier Nagaland Territorial Authority (FNTA) Bill 2026, how many eastern districts of Nagaland get autonomy?"
-      },
-      "options": {
-        "hi": [
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "en": [
-          "4",
-          "5",
-          "6",
-          "7"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "राष्ट्रपति मुर्मू ने बिल को मंज़ूरी दी। ये छह जिले हैं: तुएनसांग, मोन, लोंगलेंग, किफिरे, नोकलाक और शमातोर। FNTA 46 विषयों पर अधिकार रखेगी।",
-        "en": "President Murmu gave assent to the bill. The six districts are Tuensang, Mon, Longleng, Kiphire, Noklak and Shamator. FNTA will have powers over 46 subjects."
-      }
-    },
-    {
-      "q": {
-        "hi": "27 अक्टूबर को इन्फैंट्री डे 1947 में किस स्थान पर सैनिकों के उतरने की याद में मनाया जाता है?",
-        "en": "Infantry Day (27 October) commemorates the landing of troops at which place in 1947?"
-      },
-      "options": {
-        "hi": [
-          "जम्मू",
-          "लेह",
-          "बारामुला",
-          "श्रीनगर"
-        ],
-        "en": [
-          "Jammu",
-          "Leh",
-          "Baramulla",
-          "Srinagar"
-        ]
-      },
-      "answer": 3,
-      "explain": {
-        "hi": "27 अक्टूबर 1947 को सिख रेजिमेंट की पहली बटालियन श्रीनगर हवाई अड्डे पर उतरी थी। 2026 में यह 80वां इन्फैंट्री डे था। इसे शौर्य दिवस भी कहते हैं।",
-        "en": "On 27 October 1947 the 1st Battalion of the Sikh Regiment landed at Srinagar airfield. 2026 marked the 80th Infantry Day, also called Shaurya Diwas."
-      }
-    },
-    {
-      "q": {
-        "hi": "प्रधानमंत्री मोदी ने RBI के डेटा सेंटर और साइबर सुरक्षा प्रशिक्षण संस्थान का उद्घाटन किस शहर के पास किया?",
-        "en": "Near which city did PM Modi inaugurate the RBI's Data Centre and Cybersecurity Training Institute?"
-      },
-      "options": {
-        "hi": [
-          "भुवनेश्वर",
-          "वाराणसी",
-          "हैदराबाद",
-          "मुंबई"
-        ],
-        "en": [
-          "Bhubaneswar",
-          "Varanasi",
-          "Hyderabad",
-          "Mumbai"
-        ]
-      },
-      "answer": 0,
-      "explain": {
-        "hi": "उद्घाटन भुवनेश्वर (ओडिशा) के पास जटनी के इन्फो वैली-II में हुआ। उसी दिन प्रधानमंत्री वाराणसी में भी थे, जहां उन्होंने वायुसेना दिवस का प्रदर्शन देखा।",
-        "en": "The inauguration was at Info Valley-II, Jatni, near Bhubaneswar, Odisha. The same day the PM was in Varanasi, where he watched the IAF Day aerial display."
-      }
-    }
-  ],
-  "2026-12-30": [
-    {
-      "q": {
-        "hi": "FIDE World Rapid Chess Championship 2026 का खिताब किस भारतीय ग्रैंडमास्टर ने जीता?",
-        "en": "Which Indian Grandmaster won the FIDE World Rapid Chess Championship 2026 title?"
-      },
-      "options": {
-        "hi": [
-          "आर. प्रग्गनानंद",
-          "प्रणव वी (प्रणव वेंकटेश)",
-          "विश्वनाथन आनंद",
-          "डी. गुकेश"
-        ],
-        "en": [
-          "R. Praggnanandhaa",
-          "Pranav V (Pranav Venkatesh)",
-          "Viswanathan Anand",
-          "D. Gukesh"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "प्रणव वेंकटेश ने इस्तांबुल (तुर्किये) में 13 में से 10 अंक लेकर खिताब जीता और अंतिम राउंड में प्रग्गनानंद को हराया।",
-        "en": "Pranav Venkatesh won the title in Istanbul, Türkiye, scoring 10 out of 13 and beating Praggnanandhaa in the final round."
-      }
-    },
-    {
-      "q": {
-        "hi": "दिसंबर 2026 में अटल पेंशन योजना (APY) के कुल नामांकन किस आंकड़े को पार कर गए?",
-        "en": "In December 2026, Atal Pension Yojana (APY) gross enrolments crossed which figure?"
-      },
-      "options": {
-        "hi": [
-          "8 करोड़",
-          "9 करोड़",
-          "10 करोड़",
-          "12 करोड़"
-        ],
-        "en": [
-          "8 crore",
-          "9 crore",
-          "10 crore",
-          "12 crore"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "वित्त मंत्रालय ने बताया कि APY नामांकन 10 करोड़ पार कर गए; वित्त वर्ष 2026-27 में महिला नामांकन का हिस्सा 55.35% रहा।",
-        "en": "The Finance Ministry said APY enrolments crossed 10 crore; women accounted for 55.35% of enrolments in FY 2026-27."
-      }
-    },
-    {
-      "q": {
-        "hi": "जनगणना 2027 भारत की कौन-सी जनगणना होगी?",
-        "en": "Census 2027 will be which Census of India?"
-      },
-      "options": {
-        "hi": [
-          "16वीं",
-          "15वीं",
-          "17वीं",
-          "18वीं"
-        ],
-        "en": [
-          "16th",
-          "15th",
-          "17th",
-          "18th"
-        ]
-      },
-      "answer": 0,
-      "explain": {
-        "hi": "जनगणना 2027 भारत की 16वीं जनगणना है। शेष राज्यों/केंद्र शासित प्रदेशों में जनसंख्या गणना 25 जनवरी से 28 फरवरी 2027 तक निर्धारित है।",
-        "en": "Census 2027 is India's 16th Census. Population enumeration in the remaining States/UTs is scheduled from 25 January to 28 February 2027."
-      }
-    },
-    {
-      "q": {
-        "hi": "राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक 2026 के तहत खिलाड़ियों को प्रतिबंधित दवाएं देने पर अधिकतम कितनी जेल हो सकती है?",
-        "en": "Under the National Anti-Doping (Amendment) Bill 2026, what is the maximum jail term for supplying banned drugs to athletes?"
-      },
-      "options": {
-        "hi": [
-          "2 वर्ष",
-          "3 वर्ष",
-          "5 वर्ष",
-          "7 वर्ष"
-        ],
-        "en": [
-          "2 years",
-          "3 years",
-          "5 years",
-          "7 years"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "विधेयक में अधिकतम 5 वर्ष की जेल का प्रावधान है, और खिलाड़ी नाबालिग हो तो 10 वर्ष तक। यह राष्ट्रीय डोपिंग-रोधी अधिनियम, 2022 में संशोधन करता है।",
-        "en": "The Bill provides up to five years in jail, or 10 if the athlete is a minor. It amends the National Anti-Doping Act, 2022."
-      }
-    },
-    {
-      "q": {
-        "hi": "DRDO ने उन्नत Pinaka Long Range Guided Rocket का सफल परीक्षण कहां किया?",
-        "en": "Where did DRDO successfully flight-test the advanced Pinaka Long Range Guided Rocket?"
-      },
-      "options": {
-        "hi": [
-          "पोखरण, राजस्थान",
-          "चांदीपुर, ओडिशा",
-          "श्रीहरिकोटा, आंध्र प्रदेश",
-          "महाजन, राजस्थान"
-        ],
-        "en": [
-          "Pokhran, Rajasthan",
-          "Chandipur, Odisha",
-          "Sriharikota, Andhra Pradesh",
-          "Mahajan, Rajasthan"
-        ]
-      },
-      "answer": 1,
-      "explain": {
-        "hi": "DRDO ने 29 दिसंबर 2026 को ओडिशा के चांदीपुर से उन्नत Pinaka निर्देशित रॉकेट का सफल उड़ान परीक्षण किया।",
-        "en": "DRDO carried out a successful flight test of the advanced Pinaka guided rocket from Chandipur, Odisha, on 29 December 2026."
-      }
-    },
-    {
-      "q": {
-        "hi": "राष्ट्रपति द्रौपदी मुर्मू ने लगभग 132 एकड़ का 'राष्ट्रपति उद्यान' किस शहर में उद्घाटित किया?",
-        "en": "In which city did President Droupadi Murmu inaugurate the roughly 132-acre 'Rashtrapati Udyan'?"
-      },
-      "options": {
-        "hi": [
-          "लखनऊ",
-          "जयपुर",
-          "देहरादून",
-          "शिमला"
-        ],
-        "en": [
-          "Lucknow",
-          "Jaipur",
-          "Dehradun",
-          "Shimla"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "राष्ट्रपति उद्यान देहरादून में है, जिसमें नौ थीम गार्डन हैं; यह 1 जनवरी 2027 से आगंतुकों के लिए खुलना था।",
-        "en": "Rashtrapati Udyan is in Dehradun and has nine theme gardens; it was to open to visitors from 1 January 2027."
-      }
-    },
-    {
-      "q": {
-        "hi": "रेलवे (संशोधन) विधेयक 2026 रेलवे की कौन-सी नई श्रेणी जोड़ता है?",
-        "en": "The Railways (Amendment) Bill 2026 adds which new category of railways?"
-      },
-      "options": {
-        "hi": [
-          "सहकारी रेलवे",
-          "निजी रेलवे",
-          "मेट्रो रेलवे",
-          "अधिसूचित रेलवे (Notified Railway)"
-        ],
-        "en": [
-          "Cooperative Railway",
-          "Private Railway",
-          "Metro Railway",
-          "Notified Railway"
-        ]
-      },
-      "answer": 3,
-      "explain": {
-        "hi": "विधेयक रेलवे अधिनियम, 1989 में संशोधन कर हाई-स्पीड लाइनों और नई तकनीकों के लिए 'अधिसूचित रेलवे' नामक तीसरी श्रेणी जोड़ता है।",
-        "en": "The Bill amends the Railways Act, 1989 and adds a third category, 'Notified Railway', for high-speed lines and newer technologies."
-      }
-    },
-    {
-      "q": {
-        "hi": "RBI की रिपोर्ट के अनुसार सितंबर 2026 में बैंकों का सकल NPA अनुपात कितना रहा?",
-        "en": "According to the RBI report, what was banks' gross NPA ratio in September 2026?"
-      },
-      "options": {
-        "hi": [
-          "1.5%",
-          "2.5%",
-          "3.1%",
-          "4.0%"
-        ],
-        "en": [
-          "1.5%",
-          "2.5%",
-          "3.1%",
-          "4.0%"
-        ]
-      },
-      "answer": 0,
-      "explain": {
-        "hi": "RBI की 'Report on Trend and Progress of Banking in India' के अनुसार सकल NPA सितंबर 2026 में 1.5% रहा, जो कई दशकों का न्यूनतम स्तर है।",
-        "en": "The RBI's Report on Trend and Progress of Banking in India put gross NPAs at 1.5% in September 2026, a multi-decade low."
-      }
-    },
-    {
-      "q": {
-        "hi": "7वें राष्ट्रीय जल पुरस्कार 2025 में सर्वश्रेष्ठ राज्य श्रेणी में पहला स्थान किसे मिला?",
-        "en": "Which State secured first position in the Best State category of the 7th National Water Awards 2025?"
-      },
-      "options": {
-        "hi": [
-          "गुजरात",
-          "हरियाणा",
-          "उत्तर प्रदेश",
-          "मध्य प्रदेश"
-        ],
-        "en": [
-          "Gujarat",
-          "Haryana",
-          "Uttar Pradesh",
-          "Madhya Pradesh"
-        ]
-      },
-      "answer": 2,
-      "explain": {
-        "hi": "राष्ट्रपति मुर्मू ने 28 दिसंबर 2026 को नई दिल्ली में पुरस्कार दिए; उत्तर प्रदेश पहला, हरियाणा दूसरा और गुजरात तीसरा रहा।",
-        "en": "President Murmu presented the awards in New Delhi on 28 December 2026; Uttar Pradesh was first, Haryana second and Gujarat third."
-      }
-    },
-    {
-      "q": {
-        "hi": "Rare Earth Permanent Magnet Scheme का कुल परिव्यय कितना है, जिसके तहत पहले पांच लाभार्थी चुने गए?",
-        "en": "What is the total outlay of the Rare Earth Permanent Magnet Scheme, under which the first five beneficiaries were selected?"
-      },
-      "options": {
-        "hi": [
-          "₹7,280 करोड़",
-          "₹5,280 करोड़",
-          "₹6,280 करोड़",
-          "₹8,280 करोड़"
-        ],
-        "en": [
-          "Rs 7,280 crore",
-          "Rs 5,280 crore",
-          "Rs 6,280 crore",
-          "Rs 8,280 crore"
-        ]
-      },
-      "answer": 0,
-      "explain": {
-        "hi": "₹7,280 करोड़ की योजना के तहत पांच लाभार्थियों को वार्षिक 5,400 टन दुर्लभ मृदा स्थायी चुंबक क्षमता के लिए आशय पत्र मिले।",
-        "en": "Under the Rs 7,280 crore scheme, five beneficiaries received Letters of Intent for 5,400 tonnes of annual rare earth permanent magnet capacity."
-      }
-    }
-  ],
-  "2026-12-31": [
-    {
-      "answer": 1,
-      "explain": {
-        "en": "The Law and Justice Ministry constituted the Commission under the Delimitation Act, 2026; former Supreme Court judge Satish Chandra Sharma is chairperson and the tenure is two years.",
-        "hi": "विधि एवं न्याय मंत्रालय ने परिसीमन अधिनियम, 2026 के तहत आयोग गठित किया; पूर्व सर्वोच्च न्यायालय न्यायाधीश सतीश चंद्र शर्मा अध्यक्ष हैं और आयोग का कार्यकाल दो वर्ष है।"
-      },
-      "options": {
-        "en": [
-          "Gyanesh Kumar",
-          "Justice Satish Chandra Sharma",
-          "Om Birla",
-          "Justice Pankaj Mithal"
-        ],
-        "hi": [
-          "ज्ञानेश कुमार",
-          "न्यायमूर्ति सतीश चंद्र शर्मा",
-          "ओम बिरला",
-          "न्यायमूर्ति पंकज मिथल"
-        ]
-      },
-      "q": {
-        "en": "Who was appointed chairperson of the Delimitation Commission constituted on 30 December 2026?",
-        "hi": "30 दिसंबर 2026 को गठित परिसीमन आयोग (Delimitation Commission) के अध्यक्ष कौन बनाए गए?"
-      }
-    },
-    {
-      "answer": 2,
-      "explain": {
-        "en": "The session ran from 21 to 30 December 2026 with seven sittings, and seven Bills were passed by both Houses.",
-        "hi": "21 से 30 दिसंबर 2026 तक चले सत्र में सात बैठकें हुईं और सात विधेयक दोनों सदनों से पारित हुए।"
-      },
-      "options": {
-        "en": [
-          "5",
-          "6",
-          "7",
-          "8"
-        ],
-        "hi": [
-          "5",
-          "6",
-          "7",
-          "8"
-        ]
-      },
-      "q": {
-        "en": "How many Bills were passed by both Houses in Parliament's Winter Session 2026?",
-        "hi": "संसद के शीतकालीन सत्र 2026 में दोनों सदनों द्वारा कुल कितने विधेयक पारित किए गए?"
-      }
-    },
-    {
-      "answer": 0,
-      "explain": {
-        "en": "1990-batch IFS officer Pavan Kapoor succeeded Vikram Misri; his service has been extended until 29 December 2028.",
-        "hi": "1990 बैच के IFS अधिकारी पवन कपूर ने विक्रम मिस्री का स्थान लिया; उनकी सेवा 29 दिसंबर 2028 तक बढ़ाई गई है।"
-      },
-      "options": {
-        "en": [
-          "Pavan Kapoor",
-          "Vikram Misri",
-          "S. Jaishankar",
-          "Ajit Doval"
-        ],
-        "hi": [
-          "पवन कपूर",
-          "विक्रम मिस्री",
-          "एस. जयशंकर",
-          "अजीत डोभाल"
-        ]
-      },
-      "q": {
-        "en": "Who assumed charge as India's Foreign Secretary on 30 December 2026?",
-        "hi": "30 दिसंबर 2026 को भारत के विदेश सचिव का कार्यभार किसने संभाला?"
-      }
-    },
-    {
-      "answer": 2,
-      "explain": {
-        "en": "Senior IRS officer Sunil Kumar Singh will take charge as CBDT Chairman from 1 January 2027, succeeding Ravi Agrawal.",
-        "hi": "वरिष्ठ IRS अधिकारी सुनील कुमार सिंह 1 जनवरी 2027 से CBDT अध्यक्ष का कार्यभार संभालेंगे और रवि अग्रवाल का स्थान लेंगे।"
-      },
-      "options": {
-        "en": [
-          "Ravi Agrawal",
-          "Nitin Gupta",
-          "Sunil Kumar Singh",
-          "Sanjay Kumar Agarwal"
-        ],
-        "hi": [
-          "रवि अग्रवाल",
-          "नितिन गुप्ता",
-          "सुनील कुमार सिंह",
-          "संजय कुमार अग्रवाल"
-        ]
-      },
-      "q": {
-        "en": "Who was appointed the new Chairman of the Central Board of Direct Taxes (CBDT)?",
-        "hi": "केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) के नए अध्यक्ष कौन नियुक्त किए गए?"
-      }
-    },
-    {
-      "answer": 0,
-      "explain": {
-        "en": "Stress tests of 46 banks project GNPA to remain at 1.6% by March 2028 in the baseline scenario; adverse scenarios put it at 2.9% and 3.8%.",
-        "hi": "46 बैंकों के तनाव परीक्षण में आधारभूत परिदृश्य में GNPA मार्च 2028 तक 1.6% रहने का अनुमान है; प्रतिकूल परिदृश्यों में यह 2.9% और 3.8% तक जा सकता है।"
-      },
-      "options": {
-        "en": [
-          "1.6%",
-          "2.9%",
-          "3.8%",
-          "0.4%"
-        ],
-        "hi": [
-          "1.6%",
-          "2.9%",
-          "3.8%",
-          "0.4%"
-        ]
-      },
-      "q": {
-        "en": "According to RBI's Financial Stability Report (December 2026), at what level is banks' gross NPA ratio projected to stay by March 2028 under the baseline scenario?",
-        "hi": "RBI की वित्तीय स्थिरता रिपोर्ट (दिसंबर 2026) के अनुसार आधारभूत परिदृश्य में मार्च 2028 तक बैंकों का सकल NPA अनुपात कितना रहने का अनुमान है?"
-      }
-    },
-    {
-      "answer": 3,
-      "explain": {
-        "en": "Maharashtra received Rs 7,112 crore and Karnataka Rs 3,227 crore, totalling Rs 10,339 crore from the National Disaster Response Fund (NDRF).",
-        "hi": "महाराष्ट्र को ₹7,112 करोड़ और कर्नाटक को ₹3,227 करोड़, कुल ₹10,339 करोड़ की सहायता राष्ट्रीय आपदा मोचन निधि (NDRF) से मंजूर की गई।"
-      },
-      "options": {
-        "en": [
-          "Rs 7,112 crore",
-          "Rs 3,227 crore",
-          "Rs 30,221 crore",
-          "Rs 10,339 crore"
-        ],
-        "hi": [
-          "₹7,112 करोड़",
-          "₹3,227 करोड़",
-          "₹30,221 करोड़",
-          "₹10,339 करोड़"
-        ]
-      },
-      "q": {
-        "en": "How much special NDRF assistance did the Centre approve in total for drought-hit Maharashtra and Karnataka?",
-        "hi": "केंद्र सरकार ने सूखा प्रभावित महाराष्ट्र और कर्नाटक के लिए NDRF से कुल कितनी विशेष सहायता मंजूर की?"
-      }
-    },
-    {
-      "answer": 1,
-      "explain": {
-        "en": "The 23rd Law Commission submitted Report No. 290 on 30 December 2026, proposing a sentencing framework with 35 guidelines and a National Sentencing Council.",
-        "hi": "23वें विधि आयोग ने 30 दिसंबर 2026 को रिपोर्ट संख्या 290 सौंपी, जिसमें 35 दिशानिर्देशों वाला दंड ढांचा और राष्ट्रीय दंड परिषद का प्रस्ताव है।"
-      },
-      "options": {
-        "en": [
-          "Electoral reforms",
-          "Sentencing Policy in India",
-          "Uniform Civil Code",
-          "Cyber crime"
-        ],
-        "hi": [
-          "चुनाव सुधार",
-          "भारत में दंड नीति (Sentencing Policy)",
-          "समान नागरिक संहिता",
-          "साइबर अपराध"
-        ]
-      },
-      "q": {
-        "en": "Law Commission Report No. 290 deals with which subject?",
-        "hi": "विधि आयोग की रिपोर्ट संख्या 290 किस विषय पर है?"
-      }
-    },
-    {
-      "answer": 2,
-      "explain": {
-        "en": "KABIL began drilling in Argentina's Catamarca Province across five lithium blocks (about 15,703 hectares); it is India's first overseas lithium exploration project.",
-        "hi": "KABIL ने अर्जेंटीना के कैटामार्का प्रांत में पांच लिथियम ब्लॉकों (लगभग 15,703 हेक्टेयर) में ड्रिलिंग शुरू की; यह विदेश में भारत का पहला लिथियम अन्वेषण प्रोजेक्ट है।"
-      },
-      "options": {
-        "en": [
-          "Australia",
-          "Chile",
-          "Argentina",
-          "Bolivia"
-        ],
-        "hi": [
-          "ऑस्ट्रेलिया",
-          "चिली",
-          "अर्जेंटीना",
-          "बोलीविया"
-        ]
-      },
-      "q": {
-        "en": "In which country did India's KABIL begin lithium drilling in December 2026?",
-        "hi": "भारत की कंपनी KABIL ने दिसंबर 2026 में किस देश में लिथियम ड्रिलिंग शुरू की?"
-      }
-    },
-    {
-      "answer": 1,
-      "explain": {
-        "en": "The agreement signed on 28 December 2026 provides a $139.546 million loan for the Puducherry Integrated Urban Livability Improvement Project.",
-        "hi": "28 दिसंबर 2026 को हुए समझौते के तहत $139.546 मिलियन का ऋण पुदुचेरी एकीकृत शहरी जीवन-योग्यता सुधार परियोजना के लिए है।"
-      },
-      "options": {
-        "en": [
-          "$50 million",
-          "$139.546 million",
-          "$100 million",
-          "$200 million"
-        ],
-        "hi": [
-          "$50 मिलियन",
-          "$139.546 मिलियन",
-          "$100 मिलियन",
-          "$200 मिलियन"
-        ]
-      },
-      "q": {
-        "en": "For how much loan did India and ADB sign an agreement to improve water supply and sanitation in Puducherry?",
-        "hi": "भारत और ADB ने पुदुचेरी में जल आपूर्ति व स्वच्छता सुधार के लिए कितने ऋण का समझौता किया?"
-      }
-    },
-    {
-      "answer": 0,
-      "explain": {
-        "en": "The government extended the FAST-DS 2026 declaration deadline by a month to 31 January 2027; by 29 December over 36,000 taxpayers had declared foreign assets worth over Rs 22,000 crore.",
-        "hi": "सरकार ने FAST-DS 2026 के तहत घोषणा की अंतिम तिथि एक माह बढ़ाकर 31 जनवरी 2027 कर दी; 29 दिसंबर तक 36,000 से अधिक करदाताओं ने ₹22,000 करोड़ से अधिक की विदेशी संपत्ति घोषित की थी।"
-      },
-      "options": {
-        "en": [
-          "31 January 2027",
-          "31 December 2026",
-          "15 January 2027",
-          "28 February 2027"
-        ],
-        "hi": [
-          "31 जनवरी 2027",
-          "31 दिसंबर 2026",
-          "15 जनवरी 2027",
-          "28 फरवरी 2027"
-        ]
-      },
-      "q": {
-        "en": "The deadline for the foreign asset disclosure scheme FAST-DS 2026 was extended to which date?",
-        "hi": "विदेशी संपत्ति घोषणा योजना FAST-DS 2026 की अंतिम तिथि बढ़ाकर कब तक कर दी गई?"
-      }
-    }
-  ]
+ "2026-10-30": [
+  {
+   "q": {
+    "hi": "20वें एशियाई खेल 2026 (19 सितंबर – 4 अक्टूबर) की मेज़बानी किस शहर ने की?",
+    "en": "Which city hosted the 20th Asian Games 2026 (19 September – 4 October)?"
+   },
+   "options": {
+    "hi": [
+     "हांगझोऊ (चीन)",
+     "जकार्ता (इंडोनेशिया)",
+     "इंचियोन (दक्षिण कोरिया)",
+     "आइची-नागोया (जापान)"
+    ],
+    "en": [
+     "Hangzhou (China)",
+     "Jakarta (Indonesia)",
+     "Incheon (South Korea)",
+     "Aichi-Nagoya (Japan)"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "hi": "20वें एशियाई खेल जापान के आइची प्रान्त और नागोया शहर में 19 सितंबर से 4 अक्टूबर 2026 तक हुए। इनमें लगभग 500 भारतीय खिलाड़ियों ने हिस्सा लिया।",
+    "en": "The 20th Asian Games were held in Aichi Prefecture and Nagoya, Japan, from 19 September to 4 October 2026. India sent around 500 athletes."
+   }
+  },
+  {
+   "q": {
+    "hi": "एशियाई खेल 2026 में भारत ने कुल कितने पदक जीते और पदक तालिका में कौन सा स्थान पाया?",
+    "en": "How many medals did India win in total at the Asian Games 2026, and what rank did it get?"
+   },
+   "options": {
+    "hi": [
+     "70 पदक, 5वाँ स्थान",
+     "85 पदक, चौथा स्थान",
+     "99 पदक, तीसरा स्थान",
+     "106 पदक, चौथा स्थान"
+    ],
+    "en": [
+     "70 medals, 5th place",
+     "85 medals, 4th place",
+     "99 medals, 3rd place",
+     "106 medals, 4th place"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "भारत ने 21 स्वर्ण, 27 रजत और 37 कांस्य यानी कुल 85 पदक जीते और चौथे स्थान पर रहा। चीन (341 पदक) पहले और जापान (269) दूसरे स्थान पर रहा। यह हांगझोऊ की तुलना में कम रहा, लेकिन जकार्ता 2018 के 70 पदकों से ज़्यादा है।",
+    "en": "India won 21 gold, 27 silver and 37 bronze, 85 in total, and finished 4th. China (341 medals) was first and Japan (269) second. It was lower than Hangzhou but higher than the 70 medals at Jakarta 2018."
+   }
+  },
+  {
+   "q": {
+    "hi": "एशियाई खेल 2026 के हॉकी फाइनल में भारतीय पुरुष टीम ने किसे 5-1 से हराकर खिताब बरकरार रखा?",
+    "en": "Whom did the Indian men's hockey team beat 5-1 in the Asian Games 2026 final to retain the title?"
+   },
+   "options": {
+    "hi": [
+     "पाकिस्तान",
+     "जापान",
+     "मलेशिया",
+     "दक्षिण कोरिया"
+    ],
+    "en": [
+     "Pakistan",
+     "Japan",
+     "Malaysia",
+     "South Korea"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "भारतीय पुरुष हॉकी टीम ने फाइनल में मलेशिया को 5-1 से हराया। यह भारत का 21वाँ और आखिरी स्वर्ण पदक था। महिला हॉकी टीम ने भी 44 साल बाद एशियाई खेलों का स्वर्ण जीता।",
+    "en": "The Indian men's hockey team beat Malaysia 5-1 in the final. It was India's 21st and last gold of the Games. The women's hockey team also won Asian Games gold after a 44-year wait."
+   }
+  },
+  {
+   "q": {
+    "hi": "एशियाई खेल 2026 में बॉक्सिंग का स्वर्ण जीतकर मैरी कॉम के बाद ऐसा करने वाली दूसरी भारतीय महिला मुक्केबाज़ कौन बनीं?",
+    "en": "Who became only the second Indian woman boxer after Mary Kom to win an Asian Games gold, at the 2026 edition?"
+   },
+   "options": {
+    "hi": [
+     "लवलीना बोरगोहेन",
+     "निकहत ज़रीन",
+     "नीतू घनघस",
+     "मंजू रानी"
+    ],
+    "en": [
+     "Lovlina Borgohain",
+     "Nikhat Zareen",
+     "Nitu Ghanghas",
+     "Manju Rani"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "hi": "लवलीना बोरगोहेन ने स्वर्ण जीता और मैरी कॉम (2014 इंचियोन) के बाद एशियाई खेलों में बॉक्सिंग स्वर्ण जीतने वाली दूसरी भारतीय महिला बनीं। भारत ने इन खेलों में बॉक्सिंग के तीन खिताब जीते।",
+    "en": "Lovlina Borgohain won gold and became the second Indian woman after Mary Kom (Incheon 2014) to win an Asian Games boxing gold. India won three boxing titles at these Games."
+   }
+  },
+  {
+   "q": {
+    "hi": "नोबेल पुरस्कार 2026 (चिकित्सा/फिजियोलॉजी) किस खोज के लिए दिया गया?",
+    "en": "For which discovery was the Nobel Prize 2026 in Physiology or Medicine awarded?"
+   },
+   "options": {
+    "hi": [
+     "mRNA वैक्सीन तकनीक",
+     "CRISPR जीन एडिटिंग",
+     "प्रकाश-नियंत्रित आयन चैनल और ऑप्टोजेनेटिक्स",
+     "GLP-1 दवाएँ"
+    ],
+    "en": [
+     "mRNA vaccine technology",
+     "CRISPR gene editing",
+     "Light-gated ion channels and optogenetics",
+     "GLP-1 drugs"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "यह पुरस्कार कार्ल डाइसेरोथ, पीटर हेगमैन और जॉर्ज नागेल को प्रकाश-नियंत्रित आयन चैनलों और ऑप्टोजेनेटिक्स की खोज के लिए मिला। इस तकनीक से प्रकाश द्वारा न्यूरॉन्स को नियंत्रित किया जाता है।",
+    "en": "Karl Deisseroth, Peter Hegemann and Georg Nagel won for discoveries on light-gated ion channels and optogenetics, a technique that controls neurons using light."
+   }
+  },
+  {
+   "q": {
+    "hi": "नोबेल भौतिकी पुरस्कार 2026, IceCube न्यूट्रिनो ऑब्ज़र्वेटरी में योगदान के लिए किसे दिया गया?",
+    "en": "Who won the Nobel Prize in Physics 2026 for contributions to the IceCube Neutrino Observatory?"
+   },
+   "options": {
+    "hi": [
+     "फ्रांसिस हैल्ज़ेन",
+     "ऐन ल'ह्यूलियर",
+     "रोजर पेनरोज़",
+     "सॉल पर्लमटर"
+    ],
+    "en": [
+     "Francis Halzen",
+     "Anne L'Huillier",
+     "Roger Penrose",
+     "Saul Perlmutter"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "hi": "फ्रांसिस हैल्ज़ेन को IceCube न्यूट्रिनो ऑब्ज़र्वेटरी में निर्णायक योगदान और खगोलीय स्रोतों से आने वाले उच्च-ऊर्जा न्यूट्रिनो की खोज के लिए पुरस्कार मिला।",
+    "en": "Francis Halzen was honoured for his decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin."
+   }
+  },
+  {
+   "q": {
+    "hi": "नोबेल रसायन पुरस्कार 2026 हेनरी कागन और केन्सो सोई को किस क्षेत्र में योगदान के लिए मिला?",
+    "en": "Henri B. Kagan and Kenso Soai won the Nobel Prize in Chemistry 2026 for work in which area?"
+   },
+   "options": {
+    "hi": [
+     "मेटल-ऑर्गेनिक फ्रेमवर्क",
+     "क्लिक केमिस्ट्री",
+     "प्रोटीन डिज़ाइन",
+     "असममित कार्बनिक संश्लेषण"
+    ],
+    "en": [
+     "Metal-organic frameworks",
+     "Click chemistry",
+     "Protein design",
+     "Asymmetric organic synthesis"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "hi": "2026 का रसायन नोबेल असममित कार्बनिक संश्लेषण (asymmetric organic synthesis) के लिए हेनरी बी. कागन और केन्सो सोई को दिया गया।",
+    "en": "The 2026 Chemistry Nobel went to Henri B. Kagan and Kenso Soai for asymmetric organic synthesis."
+   }
+  },
+  {
+   "q": {
+    "hi": "नोबेल साहित्य पुरस्कार 2026 किसे मिला?",
+    "en": "Who won the Nobel Prize in Literature 2026?"
+   },
+   "options": {
+    "hi": [
+     "हान कांग",
+     "ऐन कार्सन",
+     "योन फ़ॉसे",
+     "लुईस ग्लिक"
+    ],
+    "en": [
+     "Han Kang",
+     "Anne Carson",
+     "Jon Fosse",
+     "Louise Glück"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "कनाडाई लेखिका ऐन कार्सन को 2026 का साहित्य नोबेल मिला। उनका लेखन कविता, गद्य, अनुवाद, आलोचना और शास्त्रीय विद्वत्ता को जोड़ता है।",
+    "en": "Canadian writer Anne Carson won the 2026 Nobel Prize in Literature. Her work combines poetry, prose, translation, criticism and classical scholarship."
+   }
+  },
+  {
+   "q": {
+    "hi": "नोबेल शांति पुरस्कार 2026 भारतीय मूल की किस न्यायविद् को मिला?",
+    "en": "Which Indian-origin jurist won the Nobel Peace Prize 2026?"
+   },
+   "options": {
+    "hi": [
+     "नरगिस मोहम्मदी",
+     "मारिया कोरिना मचाडो",
+     "नवनीतम 'नवी' पिल्लै",
+     "अबी अहमद"
+    ],
+    "en": [
+     "Narges Mohammadi",
+     "María Corina Machado",
+     "Navanethem 'Navi' Pillay",
+     "Abiy Ahmed"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "नवनीतम 'नवी' पिल्लै को शांति और अंतरराष्ट्रीय कानून को बढ़ावा देने के प्रयासों के लिए 9 अक्टूबर 2026 को शांति नोबेल दिया गया। वे भारतीय मूल की हैं।",
+    "en": "Navanethem 'Navi' Pillay was awarded the Peace Prize on 9 October 2026 for her efforts to promote peace and international law. She is of Indian origin."
+   }
+  },
+  {
+   "q": {
+    "hi": "2026 में प्रत्येक नोबेल पुरस्कार की राशि कितनी रही?",
+    "en": "What was the prize money for each Nobel Prize category in 2026?"
+   },
+   "options": {
+    "hi": [
+     "9 मिलियन स्वीडिश क्रोना",
+     "10 मिलियन स्वीडिश क्रोना",
+     "11 मिलियन स्वीडिश क्रोना",
+     "12 मिलियन स्वीडिश क्रोना"
+    ],
+    "en": [
+     "9 million SEK",
+     "10 million SEK",
+     "11 million SEK",
+     "12 million SEK"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "hi": "2026 में पुरस्कार राशि बढ़ाकर 12 मिलियन स्वीडिश क्रोना (लगभग 1.2 मिलियन डॉलर) की गई, जो 2025 में 11 मिलियन थी। पुरस्कार समारोह 10 दिसंबर को होता है।",
+    "en": "The prize money was raised to 12 million SEK (about $1.2 million) from 11 million in 2025. The award ceremony is held on 10 December."
+   }
+  },
+  {
+   "q": {
+    "hi": "FIFA विश्व कप 2026 का फाइनल किसने जीता?",
+    "en": "Who won the FIFA World Cup 2026 final?"
+   },
+   "options": {
+    "hi": [
+     "अर्जेंटीना",
+     "फ्रांस",
+     "स्पेन",
+     "इंग्लैंड"
+    ],
+    "en": [
+     "Argentina",
+     "France",
+     "Spain",
+     "England"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "स्पेन ने 19 जुलाई 2026 को न्यूयॉर्क न्यू जर्सी स्टेडियम में अर्जेंटीना को अतिरिक्त समय में 1-0 से हराकर दूसरी बार विश्व कप जीता। विजयी गोल फेरान टोरेस ने किया।",
+    "en": "Spain beat Argentina 1-0 after extra time at New York New Jersey Stadium on 19 July 2026 to win their second World Cup. Ferran Torres scored the winner."
+   }
+  },
+  {
+   "q": {
+    "hi": "FIFA विश्व कप 2026 में सर्वश्रेष्ठ खिलाड़ी का गोल्डन बॉल किसे मिला?",
+    "en": "Who won the Golden Ball (best player) at the FIFA World Cup 2026?"
+   },
+   "options": {
+    "hi": [
+     "लियोनेल मेसी",
+     "रोड्री",
+     "किलियन एम्बाप्पे",
+     "जूड बेलिंगहैम"
+    ],
+    "en": [
+     "Lionel Messi",
+     "Rodri",
+     "Kylian Mbappé",
+     "Jude Bellingham"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "स्पेन के कप्तान रोड्री को गोल्डन बॉल मिला। मेसी को सिल्वर बॉल और एम्बाप्पे को ब्रॉन्ज़ बॉल मिला। एम्बाप्पे ने 10 गोल के साथ दूसरी बार गोल्डन बूट जीता।",
+    "en": "Spain captain Rodri won the Golden Ball. Messi took the Silver Ball and Mbappé the Bronze Ball. Mbappé won the Golden Boot for a second time with 10 goals."
+   }
+  },
+  {
+   "q": {
+    "hi": "ICC पुरुष T20 विश्व कप 2026 के फाइनल (अहमदाबाद) में भारत ने न्यूज़ीलैंड को कितने रनों से हराया?",
+    "en": "By how many runs did India beat New Zealand in the ICC Men's T20 World Cup 2026 final at Ahmedabad?"
+   },
+   "options": {
+    "hi": [
+     "86 रन",
+     "96 रन",
+     "105 रन",
+     "118 रन"
+    ],
+    "en": [
+     "86 runs",
+     "96 runs",
+     "105 runs",
+     "118 runs"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "भारत ने 8 मार्च 2026 को 255/5 बनाकर न्यूज़ीलैंड को 159 पर ऑल आउट किया और 96 रन से जीत दर्ज की। भारत तीन T20 विश्व कप जीतने वाली पहली टीम, खिताब बचाने वाली पहली टीम और घरेलू ज़मीन पर जीतने वाली पहली टीम बनी। कप्तान सूर्यकुमार यादव थे।",
+    "en": "On 8 March 2026 India made 255/5 and bowled New Zealand out for 159 to win by 96 runs. India became the first team to win three T20 World Cups, the first to defend the title and the first to win it at home. Suryakumar Yadav was captain."
+   }
+  },
+  {
+   "q": {
+    "hi": "T20 विश्व कप 2026 में 'प्लेयर ऑफ़ द टूर्नामेंट' कौन चुना गया?",
+    "en": "Who was named Player of the Tournament at the T20 World Cup 2026?"
+   },
+   "options": {
+    "hi": [
+     "जसप्रीत बुमराह",
+     "साहिबज़ादा फ़रहान",
+     "संजू सैमसन",
+     "विल जैक्स"
+    ],
+    "en": [
+     "Jasprit Bumrah",
+     "Sahibzada Farhan",
+     "Sanju Samson",
+     "Will Jacks"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "संजू सैमसन ने लगभग 199 की स्ट्राइक रेट से 321 रन बनाए और 'प्लेयर ऑफ़ द टूर्नामेंट' बने। सबसे ज़्यादा रन पाकिस्तान के साहिबज़ादा फ़रहान (383) ने बनाए।",
+    "en": "Sanju Samson scored 321 runs at a strike rate of nearly 199 and was named Player of the Tournament. Pakistan's Sahibzada Farhan scored the most runs (383)."
+   }
+  },
+  {
+   "q": {
+    "hi": "T20 विश्व कप 2026 के फाइनल में 'प्लेयर ऑफ़ द मैच' जसप्रीत बुमराह के गेंदबाज़ी आँकड़े क्या थे?",
+    "en": "What were the bowling figures of Jasprit Bumrah, Player of the Match in the T20 World Cup 2026 final?"
+   },
+   "options": {
+    "hi": [
+     "3/12",
+     "4/22",
+     "5/18",
+     "4/15"
+    ],
+    "en": [
+     "3/12",
+     "4/22",
+     "5/18",
+     "4/15"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "hi": "बुमराह ने 4 ओवर में 15 रन देकर 4 विकेट लिए और वे फाइनल के प्लेयर ऑफ़ द मैच बने। वे 14 विकेट के साथ टूर्नामेंट के संयुक्त सर्वाधिक विकेट लेने वाले गेंदबाज़ भी रहे।",
+    "en": "Bumrah took 4 wickets for 15 runs in 4 overs and was Player of the Match in the final. He also finished as the joint-leading wicket-taker with 14 wickets."
+   }
+  },
+  {
+   "q": {
+    "hi": "7 अक्टूबर 2026 की MPC बैठक के बाद RBI की रेपो दर कितनी हो गई?",
+    "en": "What did the RBI repo rate become after the MPC meeting of 7 October 2026?"
+   },
+   "options": {
+    "hi": [
+     "5.25%",
+     "5.50%",
+     "5.75%",
+     "6.00%"
+    ],
+    "en": [
+     "5.25%",
+     "5.50%",
+     "5.75%",
+     "6.00%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "MPC ने सर्वसम्मति से रेपो दर 25 आधार अंक बढ़ाकर 5.25% से 5.50% की। यह लगभग तीन साल में पहली बढ़ोतरी है। SDF दर 5.25% और MSF व बैंक दर 5.75% हैं। अगली MPC बैठक 2-4 दिसंबर 2026 को है।",
+    "en": "The MPC unanimously raised the repo rate by 25 bps from 5.25% to 5.50%, the first hike in nearly three years. SDF is 5.25% and MSF and Bank Rate are 5.75%. The next MPC meeting is on 2-4 December 2026."
+   }
+  },
+  {
+   "q": {
+    "hi": "अक्टूबर 2026 की मौद्रिक नीति में RBI ने अपना रुख (stance) किसमें बदला?",
+    "en": "To what did the RBI change its monetary policy stance in the October 2026 policy?"
+   },
+   "options": {
+    "hi": [
+     "तटस्थ (Neutral)",
+     "उदार (Accommodative)",
+     "संतुलित सख्ती (Calibrated Tightening)",
+     "समायोजन वापसी (Withdrawal of Accommodation)"
+    ],
+    "en": [
+     "Neutral",
+     "Accommodative",
+     "Calibrated Tightening",
+     "Withdrawal of Accommodation"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "RBI गवर्नर संजय मल्होत्रा ने रुख 'तटस्थ' से बदलकर 'संतुलित सख्ती' कर दिया, जिसका मतलब है कि निकट भविष्य में दर कटौती की संभावना नहीं है। RBI ने FY27 के लिए GDP वृद्धि 7.1% और CPI मुद्रास्फीति 5.2% का अनुमान रखा है।",
+    "en": "Governor Sanjay Malhotra shifted the stance from 'neutral' to 'calibrated tightening', meaning near-term rate cuts are off the table. RBI projects FY27 GDP growth at 7.1% and CPI inflation at 5.2%."
+   }
+  },
+  {
+   "q": {
+    "hi": "2026 के विधानसभा चुनाव में TMC का 15 साल का शासन खत्म होने के बाद पश्चिम बंगाल के मुख्यमंत्री के रूप में किसने शपथ ली?",
+    "en": "Who was sworn in as West Bengal Chief Minister after the 2026 election ended TMC's 15-year rule?"
+   },
+   "options": {
+    "hi": [
+     "दिलीप घोष",
+     "समिक भट्टाचार्य",
+     "शुभेंदु अधिकारी",
+     "सुकांत मजूमदार"
+    ],
+    "en": [
+     "Dilip Ghosh",
+     "Samik Bhattacharya",
+     "Suvendu Adhikari",
+     "Sukanta Majumdar"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "9 मई 2026 को शुभेंदु अधिकारी ने कोलकाता के ब्रिगेड परेड ग्राउंड में पश्चिम बंगाल के पहले भाजपा मुख्यमंत्री के रूप में शपथ ली। भाजपा ने 294 में से 207 सीटें जीतीं और TMC 80 सीटों पर सिमट गई।",
+    "en": "Suvendu Adhikari was sworn in on 9 May 2026 at Brigade Parade Ground, Kolkata, as West Bengal's first BJP Chief Minister. The BJP won 207 of 294 seats while the TMC was reduced to 80."
+   }
+  },
+  {
+   "q": {
+    "hi": "अक्टूबर 2026 में अशोक सेन किस प्रतिष्ठित पदक को पाने वाले पहले भारतीय भौतिकविद् बने?",
+    "en": "In October 2026, Ashoke Sen became the first Indian physicist to receive which prestigious medal?"
+   },
+   "options": {
+    "hi": [
+     "डिराक मेडल",
+     "ऑस्कर क्लेन मेडल",
+     "अबेल पुरस्कार",
+     "फील्ड्स मेडल"
+    ],
+    "en": [
+     "Dirac Medal",
+     "Oskar Klein Medal",
+     "Abel Prize",
+     "Fields Medal"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "उन्हें स्ट्रिंग थ्योरी में योगदान के लिए ऑस्कर क्लेन मेडल 2026 मिला। यह पदक स्टॉकहोम विश्वविद्यालय और रॉयल स्वीडिश एकेडमी की नोबेल भौतिकी समिति देती है।",
+    "en": "He received the Oskar Klein Medal 2026 for his work in string theory. The medal is awarded by Stockholm University and the Nobel Committee for Physics of the Royal Swedish Academy."
+   }
+  },
+  {
+   "q": {
+    "hi": "25 अक्टूबर 2026 के रन-ऑफ चुनाव में कौन चौथी बार ब्राज़ील का राष्ट्रपति चुना गया?",
+    "en": "Who was re-elected President of Brazil for a fourth term in the 25 October 2026 run-off?"
+   },
+   "options": {
+    "hi": [
+     "फ्लावियो बोल्सोनारो",
+     "जायर बोल्सोनारो",
+     "लुइज़ इनासियो लूला दा सिल्वा",
+     "डिल्मा रूसेफ"
+    ],
+    "en": [
+     "Flávio Bolsonaro",
+     "Jair Bolsonaro",
+     "Luiz Inácio Lula da Silva",
+     "Dilma Rousseff"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "लूला को लगभग 51.79% वोट मिले और फ्लावियो बोल्सोनारो को 48.21%। वे 5 जनवरी 2027 को शपथ लेंगे।",
+    "en": "Lula won about 51.79% of the vote against Flávio Bolsonaro's 48.21%. He is set to be sworn in on 5 January 2027."
+   }
+  },
+  {
+   "q": {
+    "hi": "5वें एशियाई पैरा खेल 2026 (18 से 24 अक्टूबर) किस देश में हुए?",
+    "en": "In which country were the 5th Asian Para Games 2026 (18 to 24 October) held?"
+   },
+   "options": {
+    "hi": [
+     "जापान",
+     "चीन",
+     "दक्षिण कोरिया",
+     "कतर"
+    ],
+    "en": [
+     "Japan",
+     "China",
+     "South Korea",
+     "Qatar"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "hi": "खेल जापान के आइची और नागोया में हुए। अगले एशियाई पैरा खेल 2030 में दोहा (कतर) में होंगे।",
+    "en": "The Games were held in Aichi and Nagoya, Japan. The next Asian Para Games in 2030 will be hosted by Doha, Qatar."
+   }
+  },
+  {
+   "q": {
+    "hi": "एशियाई पैरा खेल 2026 में भारत ने कुल कितने पदक जीते और चौथा स्थान पाया?",
+    "en": "How many medals in total did India win at the Asian Para Games 2026 to finish 4th?"
+   },
+   "options": {
+    "hi": [
+     "99",
+     "108",
+     "114",
+     "124"
+    ],
+    "en": [
+     "99",
+     "108",
+     "114",
+     "124"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "भारत ने 30 स्वर्ण, 35 रजत और 49 कांस्य यानी कुल 114 पदक जीते। यह भारत का अब तक का सर्वश्रेष्ठ प्रदर्शन है (पिछली बार 2023 में 111 पदक)। चीन पहले स्थान पर रहा।",
+    "en": "India won 30 gold, 35 silver and 49 bronze, 114 in total, its best-ever haul (previous best was 111 in 2023). China topped the table."
+   }
+  },
+  {
+   "q": {
+    "hi": "आर्मी कमांडर्स कॉन्फ्रेंस में संशोधित 'लैंड वारफेयर डॉक्ट्रिन' किसने जारी की?",
+    "en": "Who released the revised 'Land Warfare Doctrine' at the Army Commanders' Conference?"
+   },
+   "options": {
+    "hi": [
+     "अमित शाह",
+     "एस. जयशंकर",
+     "जनरल धीरज सेठ",
+     "राजनाथ सिंह"
+    ],
+    "en": [
+     "Amit Shah",
+     "S. Jaishankar",
+     "General Dhiraj Seth",
+     "Rajnath Singh"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "hi": "रक्षा मंत्री राजनाथ सिंह ने इसे जारी किया। यह दिसंबर 2018 की डॉक्ट्रिन की जगह लेती है और इसमें ड्रोन, AI और मल्टी-डोमेन ऑपरेशन्स शामिल हैं। सम्मेलन की अध्यक्षता सेना प्रमुख जनरल धीरज सेठ ने की।",
+    "en": "Defence Minister Rajnath Singh released it. It replaces the December 2018 doctrine and covers drones, AI and multi-domain operations. The conference was chaired by Army Chief General Dhiraj Seth."
+   }
+  },
+  {
+   "q": {
+    "hi": "2029 की सीनियर वर्ल्ड वेटलिफ्टिंग चैंपियनशिप की मेज़बानी कौन-सा भारतीय शहर करेगा?",
+    "en": "Which Indian city will host the 2029 Senior World Weightlifting Championships?"
+   },
+   "options": {
+    "hi": [
+     "गांधीनगर",
+     "अहमदाबाद",
+     "मुंबई",
+     "नई दिल्ली"
+    ],
+    "en": [
+     "Gandhinagar",
+     "Ahmedabad",
+     "Mumbai",
+     "New Delhi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "IWF ने अहमदाबाद को चुना। भारत पहली बार सीनियर वर्ल्ड वेटलिफ्टिंग चैंपियनशिप की मेज़बानी करेगा। अहमदाबाद 2030 राष्ट्रमंडल खेलों की भी मेज़बानी करेगा।",
+    "en": "The IWF picked Ahmedabad, so India will host the senior event for the first time. Ahmedabad is also scheduled to host the 2030 Commonwealth Games."
+   }
+  },
+  {
+   "q": {
+    "hi": "IITM, नई दिल्ली में उद्घाटित 'AATAL' प्रयोगशाला किस काम से जुड़ी है?",
+    "en": "The 'AATAL' laboratory inaugurated at IITM, New Delhi is related to which work?"
+   },
+   "options": {
+    "hi": [
+     "भूकंप की भविष्यवाणी",
+     "समुद्री धाराओं का अध्ययन",
+     "वायु प्रदूषण के स्रोतों और एरोसोल की विषाक्तता का विश्लेषण",
+     "मिट्टी की जांच"
+    ],
+    "en": [
+     "Earthquake prediction",
+     "Study of ocean currents",
+     "Analysing air pollution sources and aerosol toxicity",
+     "Soil testing"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "AATAL यानी वायुमंडलीय रसायन और एरोसोल विषाक्तता विश्लेषण प्रयोगशाला। इसका उद्घाटन डॉ. जितेंद्र सिंह ने किया और यह मिशन मौसम के तहत बनी है।",
+    "en": "AATAL stands for Atmospheric Chemistry and Aerosol Toxicity Analysis Laboratory. It was inaugurated by Dr Jitendra Singh and was set up under Mission Mausam."
+   }
+  },
+  {
+   "q": {
+    "hi": "फ्रंटियर नागालैंड टेरिटोरियल अथॉरिटी (FNTA) बिल 2026 के तहत नागालैंड के कितने पूर्वी जिलों को स्वायत्तता मिलेगी?",
+    "en": "Under the Frontier Nagaland Territorial Authority (FNTA) Bill 2026, how many eastern districts of Nagaland get autonomy?"
+   },
+   "options": {
+    "hi": [
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "en": [
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "राष्ट्रपति मुर्मू ने बिल को मंज़ूरी दी। ये छह जिले हैं: तुएनसांग, मोन, लोंगलेंग, किफिरे, नोकलाक और शमातोर। FNTA 46 विषयों पर अधिकार रखेगी।",
+    "en": "President Murmu gave assent to the bill. The six districts are Tuensang, Mon, Longleng, Kiphire, Noklak and Shamator. FNTA will have powers over 46 subjects."
+   }
+  },
+  {
+   "q": {
+    "hi": "27 अक्टूबर को इन्फैंट्री डे 1947 में किस स्थान पर सैनिकों के उतरने की याद में मनाया जाता है?",
+    "en": "Infantry Day (27 October) commemorates the landing of troops at which place in 1947?"
+   },
+   "options": {
+    "hi": [
+     "जम्मू",
+     "लेह",
+     "बारामुला",
+     "श्रीनगर"
+    ],
+    "en": [
+     "Jammu",
+     "Leh",
+     "Baramulla",
+     "Srinagar"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "hi": "27 अक्टूबर 1947 को सिख रेजिमेंट की पहली बटालियन श्रीनगर हवाई अड्डे पर उतरी थी। 2026 में यह 80वां इन्फैंट्री डे था। इसे शौर्य दिवस भी कहते हैं।",
+    "en": "On 27 October 1947 the 1st Battalion of the Sikh Regiment landed at Srinagar airfield. 2026 marked the 80th Infantry Day, also called Shaurya Diwas."
+   }
+  },
+  {
+   "q": {
+    "hi": "प्रधानमंत्री मोदी ने RBI के डेटा सेंटर और साइबर सुरक्षा प्रशिक्षण संस्थान का उद्घाटन किस शहर के पास किया?",
+    "en": "Near which city did PM Modi inaugurate the RBI's Data Centre and Cybersecurity Training Institute?"
+   },
+   "options": {
+    "hi": [
+     "भुवनेश्वर",
+     "वाराणसी",
+     "हैदराबाद",
+     "मुंबई"
+    ],
+    "en": [
+     "Bhubaneswar",
+     "Varanasi",
+     "Hyderabad",
+     "Mumbai"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "hi": "उद्घाटन भुवनेश्वर (ओडिशा) के पास जटनी के इन्फो वैली-II में हुआ। उसी दिन प्रधानमंत्री वाराणसी में भी थे, जहां उन्होंने वायुसेना दिवस का प्रदर्शन देखा।",
+    "en": "The inauguration was at Info Valley-II, Jatni, near Bhubaneswar, Odisha. The same day the PM was in Varanasi, where he watched the IAF Day aerial display."
+   }
+  }
+ ],
+ "2026-12-30": [
+  {
+   "q": {
+    "hi": "FIDE World Rapid Chess Championship 2026 का खिताब किस भारतीय ग्रैंडमास्टर ने जीता?",
+    "en": "Which Indian Grandmaster won the FIDE World Rapid Chess Championship 2026 title?"
+   },
+   "options": {
+    "hi": [
+     "आर. प्रग्गनानंद",
+     "प्रणव वी (प्रणव वेंकटेश)",
+     "विश्वनाथन आनंद",
+     "डी. गुकेश"
+    ],
+    "en": [
+     "R. Praggnanandhaa",
+     "Pranav V (Pranav Venkatesh)",
+     "Viswanathan Anand",
+     "D. Gukesh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "प्रणव वेंकटेश ने इस्तांबुल (तुर्किये) में 13 में से 10 अंक लेकर खिताब जीता और अंतिम राउंड में प्रग्गनानंद को हराया।",
+    "en": "Pranav Venkatesh won the title in Istanbul, Türkiye, scoring 10 out of 13 and beating Praggnanandhaa in the final round."
+   }
+  },
+  {
+   "q": {
+    "hi": "दिसंबर 2026 में अटल पेंशन योजना (APY) के कुल नामांकन किस आंकड़े को पार कर गए?",
+    "en": "In December 2026, Atal Pension Yojana (APY) gross enrolments crossed which figure?"
+   },
+   "options": {
+    "hi": [
+     "8 करोड़",
+     "9 करोड़",
+     "10 करोड़",
+     "12 करोड़"
+    ],
+    "en": [
+     "8 crore",
+     "9 crore",
+     "10 crore",
+     "12 crore"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "वित्त मंत्रालय ने बताया कि APY नामांकन 10 करोड़ पार कर गए; वित्त वर्ष 2026-27 में महिला नामांकन का हिस्सा 55.35% रहा।",
+    "en": "The Finance Ministry said APY enrolments crossed 10 crore; women accounted for 55.35% of enrolments in FY 2026-27."
+   }
+  },
+  {
+   "q": {
+    "hi": "जनगणना 2027 भारत की कौन-सी जनगणना होगी?",
+    "en": "Census 2027 will be which Census of India?"
+   },
+   "options": {
+    "hi": [
+     "16वीं",
+     "15वीं",
+     "17वीं",
+     "18वीं"
+    ],
+    "en": [
+     "16th",
+     "15th",
+     "17th",
+     "18th"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "hi": "जनगणना 2027 भारत की 16वीं जनगणना है। शेष राज्यों/केंद्र शासित प्रदेशों में जनसंख्या गणना 25 जनवरी से 28 फरवरी 2027 तक निर्धारित है।",
+    "en": "Census 2027 is India's 16th Census. Population enumeration in the remaining States/UTs is scheduled from 25 January to 28 February 2027."
+   }
+  },
+  {
+   "q": {
+    "hi": "राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक 2026 के तहत खिलाड़ियों को प्रतिबंधित दवाएं देने पर अधिकतम कितनी जेल हो सकती है?",
+    "en": "Under the National Anti-Doping (Amendment) Bill 2026, what is the maximum jail term for supplying banned drugs to athletes?"
+   },
+   "options": {
+    "hi": [
+     "2 वर्ष",
+     "3 वर्ष",
+     "5 वर्ष",
+     "7 वर्ष"
+    ],
+    "en": [
+     "2 years",
+     "3 years",
+     "5 years",
+     "7 years"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "विधेयक में अधिकतम 5 वर्ष की जेल का प्रावधान है, और खिलाड़ी नाबालिग हो तो 10 वर्ष तक। यह राष्ट्रीय डोपिंग-रोधी अधिनियम, 2022 में संशोधन करता है।",
+    "en": "The Bill provides up to five years in jail, or 10 if the athlete is a minor. It amends the National Anti-Doping Act, 2022."
+   }
+  },
+  {
+   "q": {
+    "hi": "DRDO ने उन्नत Pinaka Long Range Guided Rocket का सफल परीक्षण कहां किया?",
+    "en": "Where did DRDO successfully flight-test the advanced Pinaka Long Range Guided Rocket?"
+   },
+   "options": {
+    "hi": [
+     "पोखरण, राजस्थान",
+     "चांदीपुर, ओडिशा",
+     "श्रीहरिकोटा, आंध्र प्रदेश",
+     "महाजन, राजस्थान"
+    ],
+    "en": [
+     "Pokhran, Rajasthan",
+     "Chandipur, Odisha",
+     "Sriharikota, Andhra Pradesh",
+     "Mahajan, Rajasthan"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "hi": "DRDO ने 29 दिसंबर 2026 को ओडिशा के चांदीपुर से उन्नत Pinaka निर्देशित रॉकेट का सफल उड़ान परीक्षण किया।",
+    "en": "DRDO carried out a successful flight test of the advanced Pinaka guided rocket from Chandipur, Odisha, on 29 December 2026."
+   }
+  },
+  {
+   "q": {
+    "hi": "राष्ट्रपति द्रौपदी मुर्मू ने लगभग 132 एकड़ का 'राष्ट्रपति उद्यान' किस शहर में उद्घाटित किया?",
+    "en": "In which city did President Droupadi Murmu inaugurate the roughly 132-acre 'Rashtrapati Udyan'?"
+   },
+   "options": {
+    "hi": [
+     "लखनऊ",
+     "जयपुर",
+     "देहरादून",
+     "शिमला"
+    ],
+    "en": [
+     "Lucknow",
+     "Jaipur",
+     "Dehradun",
+     "Shimla"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "राष्ट्रपति उद्यान देहरादून में है, जिसमें नौ थीम गार्डन हैं; यह 1 जनवरी 2027 से आगंतुकों के लिए खुलना था।",
+    "en": "Rashtrapati Udyan is in Dehradun and has nine theme gardens; it was to open to visitors from 1 January 2027."
+   }
+  },
+  {
+   "q": {
+    "hi": "रेलवे (संशोधन) विधेयक 2026 रेलवे की कौन-सी नई श्रेणी जोड़ता है?",
+    "en": "The Railways (Amendment) Bill 2026 adds which new category of railways?"
+   },
+   "options": {
+    "hi": [
+     "सहकारी रेलवे",
+     "निजी रेलवे",
+     "मेट्रो रेलवे",
+     "अधिसूचित रेलवे (Notified Railway)"
+    ],
+    "en": [
+     "Cooperative Railway",
+     "Private Railway",
+     "Metro Railway",
+     "Notified Railway"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "hi": "विधेयक रेलवे अधिनियम, 1989 में संशोधन कर हाई-स्पीड लाइनों और नई तकनीकों के लिए 'अधिसूचित रेलवे' नामक तीसरी श्रेणी जोड़ता है।",
+    "en": "The Bill amends the Railways Act, 1989 and adds a third category, 'Notified Railway', for high-speed lines and newer technologies."
+   }
+  },
+  {
+   "q": {
+    "hi": "RBI की रिपोर्ट के अनुसार सितंबर 2026 में बैंकों का सकल NPA अनुपात कितना रहा?",
+    "en": "According to the RBI report, what was banks' gross NPA ratio in September 2026?"
+   },
+   "options": {
+    "hi": [
+     "1.5%",
+     "2.5%",
+     "3.1%",
+     "4.0%"
+    ],
+    "en": [
+     "1.5%",
+     "2.5%",
+     "3.1%",
+     "4.0%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "hi": "RBI की 'Report on Trend and Progress of Banking in India' के अनुसार सकल NPA सितंबर 2026 में 1.5% रहा, जो कई दशकों का न्यूनतम स्तर है।",
+    "en": "The RBI's Report on Trend and Progress of Banking in India put gross NPAs at 1.5% in September 2026, a multi-decade low."
+   }
+  },
+  {
+   "q": {
+    "hi": "7वें राष्ट्रीय जल पुरस्कार 2025 में सर्वश्रेष्ठ राज्य श्रेणी में पहला स्थान किसे मिला?",
+    "en": "Which State secured first position in the Best State category of the 7th National Water Awards 2025?"
+   },
+   "options": {
+    "hi": [
+     "गुजरात",
+     "हरियाणा",
+     "उत्तर प्रदेश",
+     "मध्य प्रदेश"
+    ],
+    "en": [
+     "Gujarat",
+     "Haryana",
+     "Uttar Pradesh",
+     "Madhya Pradesh"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "hi": "राष्ट्रपति मुर्मू ने 28 दिसंबर 2026 को नई दिल्ली में पुरस्कार दिए; उत्तर प्रदेश पहला, हरियाणा दूसरा और गुजरात तीसरा रहा।",
+    "en": "President Murmu presented the awards in New Delhi on 28 December 2026; Uttar Pradesh was first, Haryana second and Gujarat third."
+   }
+  },
+  {
+   "q": {
+    "hi": "Rare Earth Permanent Magnet Scheme का कुल परिव्यय कितना है, जिसके तहत पहले पांच लाभार्थी चुने गए?",
+    "en": "What is the total outlay of the Rare Earth Permanent Magnet Scheme, under which the first five beneficiaries were selected?"
+   },
+   "options": {
+    "hi": [
+     "₹7,280 करोड़",
+     "₹5,280 करोड़",
+     "₹6,280 करोड़",
+     "₹8,280 करोड़"
+    ],
+    "en": [
+     "Rs 7,280 crore",
+     "Rs 5,280 crore",
+     "Rs 6,280 crore",
+     "Rs 8,280 crore"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "hi": "₹7,280 करोड़ की योजना के तहत पांच लाभार्थियों को वार्षिक 5,400 टन दुर्लभ मृदा स्थायी चुंबक क्षमता के लिए आशय पत्र मिले।",
+    "en": "Under the Rs 7,280 crore scheme, five beneficiaries received Letters of Intent for 5,400 tonnes of annual rare earth permanent magnet capacity."
+   }
+  }
+ ],
+ "2026-12-31": [
+  {
+   "answer": 1,
+   "explain": {
+    "en": "The Law and Justice Ministry constituted the Commission under the Delimitation Act, 2026; former Supreme Court judge Satish Chandra Sharma is chairperson and the tenure is two years.",
+    "hi": "विधि एवं न्याय मंत्रालय ने परिसीमन अधिनियम, 2026 के तहत आयोग गठित किया; पूर्व सर्वोच्च न्यायालय न्यायाधीश सतीश चंद्र शर्मा अध्यक्ष हैं और आयोग का कार्यकाल दो वर्ष है।"
+   },
+   "options": {
+    "en": [
+     "Gyanesh Kumar",
+     "Justice Satish Chandra Sharma",
+     "Om Birla",
+     "Justice Pankaj Mithal"
+    ],
+    "hi": [
+     "ज्ञानेश कुमार",
+     "न्यायमूर्ति सतीश चंद्र शर्मा",
+     "ओम बिरला",
+     "न्यायमूर्ति पंकज मिथल"
+    ]
+   },
+   "q": {
+    "en": "Who was appointed chairperson of the Delimitation Commission constituted on 30 December 2026?",
+    "hi": "30 दिसंबर 2026 को गठित परिसीमन आयोग (Delimitation Commission) के अध्यक्ष कौन बनाए गए?"
+   }
+  },
+  {
+   "answer": 2,
+   "explain": {
+    "en": "The session ran from 21 to 30 December 2026 with seven sittings, and seven Bills were passed by both Houses.",
+    "hi": "21 से 30 दिसंबर 2026 तक चले सत्र में सात बैठकें हुईं और सात विधेयक दोनों सदनों से पारित हुए।"
+   },
+   "options": {
+    "en": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "hi": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ]
+   },
+   "q": {
+    "en": "How many Bills were passed by both Houses in Parliament's Winter Session 2026?",
+    "hi": "संसद के शीतकालीन सत्र 2026 में दोनों सदनों द्वारा कुल कितने विधेयक पारित किए गए?"
+   }
+  },
+  {
+   "answer": 0,
+   "explain": {
+    "en": "1990-batch IFS officer Pavan Kapoor succeeded Vikram Misri; his service has been extended until 29 December 2028.",
+    "hi": "1990 बैच के IFS अधिकारी पवन कपूर ने विक्रम मिस्री का स्थान लिया; उनकी सेवा 29 दिसंबर 2028 तक बढ़ाई गई है।"
+   },
+   "options": {
+    "en": [
+     "Pavan Kapoor",
+     "Vikram Misri",
+     "S. Jaishankar",
+     "Ajit Doval"
+    ],
+    "hi": [
+     "पवन कपूर",
+     "विक्रम मिस्री",
+     "एस. जयशंकर",
+     "अजीत डोभाल"
+    ]
+   },
+   "q": {
+    "en": "Who assumed charge as India's Foreign Secretary on 30 December 2026?",
+    "hi": "30 दिसंबर 2026 को भारत के विदेश सचिव का कार्यभार किसने संभाला?"
+   }
+  },
+  {
+   "answer": 2,
+   "explain": {
+    "en": "Senior IRS officer Sunil Kumar Singh will take charge as CBDT Chairman from 1 January 2027, succeeding Ravi Agrawal.",
+    "hi": "वरिष्ठ IRS अधिकारी सुनील कुमार सिंह 1 जनवरी 2027 से CBDT अध्यक्ष का कार्यभार संभालेंगे और रवि अग्रवाल का स्थान लेंगे।"
+   },
+   "options": {
+    "en": [
+     "Ravi Agrawal",
+     "Nitin Gupta",
+     "Sunil Kumar Singh",
+     "Sanjay Kumar Agarwal"
+    ],
+    "hi": [
+     "रवि अग्रवाल",
+     "नितिन गुप्ता",
+     "सुनील कुमार सिंह",
+     "संजय कुमार अग्रवाल"
+    ]
+   },
+   "q": {
+    "en": "Who was appointed the new Chairman of the Central Board of Direct Taxes (CBDT)?",
+    "hi": "केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) के नए अध्यक्ष कौन नियुक्त किए गए?"
+   }
+  },
+  {
+   "answer": 0,
+   "explain": {
+    "en": "Stress tests of 46 banks project GNPA to remain at 1.6% by March 2028 in the baseline scenario; adverse scenarios put it at 2.9% and 3.8%.",
+    "hi": "46 बैंकों के तनाव परीक्षण में आधारभूत परिदृश्य में GNPA मार्च 2028 तक 1.6% रहने का अनुमान है; प्रतिकूल परिदृश्यों में यह 2.9% और 3.8% तक जा सकता है।"
+   },
+   "options": {
+    "en": [
+     "1.6%",
+     "2.9%",
+     "3.8%",
+     "0.4%"
+    ],
+    "hi": [
+     "1.6%",
+     "2.9%",
+     "3.8%",
+     "0.4%"
+    ]
+   },
+   "q": {
+    "en": "According to RBI's Financial Stability Report (December 2026), at what level is banks' gross NPA ratio projected to stay by March 2028 under the baseline scenario?",
+    "hi": "RBI की वित्तीय स्थिरता रिपोर्ट (दिसंबर 2026) के अनुसार आधारभूत परिदृश्य में मार्च 2028 तक बैंकों का सकल NPA अनुपात कितना रहने का अनुमान है?"
+   }
+  },
+  {
+   "answer": 3,
+   "explain": {
+    "en": "Maharashtra received Rs 7,112 crore and Karnataka Rs 3,227 crore, totalling Rs 10,339 crore from the National Disaster Response Fund (NDRF).",
+    "hi": "महाराष्ट्र को ₹7,112 करोड़ और कर्नाटक को ₹3,227 करोड़, कुल ₹10,339 करोड़ की सहायता राष्ट्रीय आपदा मोचन निधि (NDRF) से मंजूर की गई।"
+   },
+   "options": {
+    "en": [
+     "Rs 7,112 crore",
+     "Rs 3,227 crore",
+     "Rs 30,221 crore",
+     "Rs 10,339 crore"
+    ],
+    "hi": [
+     "₹7,112 करोड़",
+     "₹3,227 करोड़",
+     "₹30,221 करोड़",
+     "₹10,339 करोड़"
+    ]
+   },
+   "q": {
+    "en": "How much special NDRF assistance did the Centre approve in total for drought-hit Maharashtra and Karnataka?",
+    "hi": "केंद्र सरकार ने सूखा प्रभावित महाराष्ट्र और कर्नाटक के लिए NDRF से कुल कितनी विशेष सहायता मंजूर की?"
+   }
+  },
+  {
+   "answer": 1,
+   "explain": {
+    "en": "The 23rd Law Commission submitted Report No. 290 on 30 December 2026, proposing a sentencing framework with 35 guidelines and a National Sentencing Council.",
+    "hi": "23वें विधि आयोग ने 30 दिसंबर 2026 को रिपोर्ट संख्या 290 सौंपी, जिसमें 35 दिशानिर्देशों वाला दंड ढांचा और राष्ट्रीय दंड परिषद का प्रस्ताव है।"
+   },
+   "options": {
+    "en": [
+     "Electoral reforms",
+     "Sentencing Policy in India",
+     "Uniform Civil Code",
+     "Cyber crime"
+    ],
+    "hi": [
+     "चुनाव सुधार",
+     "भारत में दंड नीति (Sentencing Policy)",
+     "समान नागरिक संहिता",
+     "साइबर अपराध"
+    ]
+   },
+   "q": {
+    "en": "Law Commission Report No. 290 deals with which subject?",
+    "hi": "विधि आयोग की रिपोर्ट संख्या 290 किस विषय पर है?"
+   }
+  },
+  {
+   "answer": 2,
+   "explain": {
+    "en": "KABIL began drilling in Argentina's Catamarca Province across five lithium blocks (about 15,703 hectares); it is India's first overseas lithium exploration project.",
+    "hi": "KABIL ने अर्जेंटीना के कैटामार्का प्रांत में पांच लिथियम ब्लॉकों (लगभग 15,703 हेक्टेयर) में ड्रिलिंग शुरू की; यह विदेश में भारत का पहला लिथियम अन्वेषण प्रोजेक्ट है।"
+   },
+   "options": {
+    "en": [
+     "Australia",
+     "Chile",
+     "Argentina",
+     "Bolivia"
+    ],
+    "hi": [
+     "ऑस्ट्रेलिया",
+     "चिली",
+     "अर्जेंटीना",
+     "बोलीविया"
+    ]
+   },
+   "q": {
+    "en": "In which country did India's KABIL begin lithium drilling in December 2026?",
+    "hi": "भारत की कंपनी KABIL ने दिसंबर 2026 में किस देश में लिथियम ड्रिलिंग शुरू की?"
+   }
+  },
+  {
+   "answer": 1,
+   "explain": {
+    "en": "The agreement signed on 28 December 2026 provides a $139.546 million loan for the Puducherry Integrated Urban Livability Improvement Project.",
+    "hi": "28 दिसंबर 2026 को हुए समझौते के तहत $139.546 मिलियन का ऋण पुदुचेरी एकीकृत शहरी जीवन-योग्यता सुधार परियोजना के लिए है।"
+   },
+   "options": {
+    "en": [
+     "$50 million",
+     "$139.546 million",
+     "$100 million",
+     "$200 million"
+    ],
+    "hi": [
+     "$50 मिलियन",
+     "$139.546 मिलियन",
+     "$100 मिलियन",
+     "$200 मिलियन"
+    ]
+   },
+   "q": {
+    "en": "For how much loan did India and ADB sign an agreement to improve water supply and sanitation in Puducherry?",
+    "hi": "भारत और ADB ने पुदुचेरी में जल आपूर्ति व स्वच्छता सुधार के लिए कितने ऋण का समझौता किया?"
+   }
+  },
+  {
+   "answer": 0,
+   "explain": {
+    "en": "The government extended the FAST-DS 2026 declaration deadline by a month to 31 January 2027; by 29 December over 36,000 taxpayers had declared foreign assets worth over Rs 22,000 crore.",
+    "hi": "सरकार ने FAST-DS 2026 के तहत घोषणा की अंतिम तिथि एक माह बढ़ाकर 31 जनवरी 2027 कर दी; 29 दिसंबर तक 36,000 से अधिक करदाताओं ने ₹22,000 करोड़ से अधिक की विदेशी संपत्ति घोषित की थी।"
+   },
+   "options": {
+    "en": [
+     "31 January 2027",
+     "31 December 2026",
+     "15 January 2027",
+     "28 February 2027"
+    ],
+    "hi": [
+     "31 जनवरी 2027",
+     "31 दिसंबर 2026",
+     "15 जनवरी 2027",
+     "28 फरवरी 2027"
+    ]
+   },
+   "q": {
+    "en": "The deadline for the foreign asset disclosure scheme FAST-DS 2026 was extended to which date?",
+    "hi": "विदेशी संपत्ति घोषणा योजना FAST-DS 2026 की अंतिम तिथि बढ़ाकर कब तक कर दी गई?"
+   }
+  }
+ ],
+ "2027-01-01": [
+  {
+   "answer": 2,
+   "explain": {
+    "en": "The Bharatiya Vayuyan Niyam, 2026 contains 220 rules, eight chapters and six schedules, replacing the Aircraft Rules, 1937.",
+    "hi": "भारतीय वायुयान नियम, 2026 में 220 नियम, 8 अध्याय और 6 अनुसूचियाँ हैं; ये विमान नियम, 1937 की जगह लागू हुए।"
+   },
+   "options": {
+    "en": [
+     "180",
+     "200",
+     "220",
+     "250"
+    ],
+    "hi": [
+     "180",
+     "200",
+     "220",
+     "250"
+    ]
+   },
+   "q": {
+    "en": "How many rules are there in the Bharatiya Vayuyan Niyam, 2026, effective from 1 January 2027?",
+    "hi": "1 जनवरी 2027 से लागू भारतीय वायुयान नियम, 2026 में कुल कितने नियम हैं?"
+   }
+  },
+  {
+   "answer": 1,
+   "explain": {
+    "en": "Under DoT directions, new accounts must be created with SIM binding to curb mobile-number misuse and cyber fraud.",
+    "hi": "दूरसंचार विभाग (DoT) के निर्देशों के तहत नए अकाउंट SIM-binding के साथ बनेंगे, ताकि मोबाइल नंबर का दुरुपयोग और साइबर धोखाधड़ी रुके।"
+   },
+   "options": {
+    "en": [
+     "Ministry of Home Affairs",
+     "Department of Telecommunications (DoT)",
+     "Ministry of Railways",
+     "Ministry of Finance"
+    ],
+    "hi": [
+     "गृह मंत्रालय",
+     "दूरसंचार विभाग (DoT)",
+     "रेल मंत्रालय",
+     "वित्त मंत्रालय"
+    ]
+   },
+   "q": {
+    "en": "Under which department's directions did SIM-binding rules for messaging apps take effect from 1 January 2027?",
+    "hi": "मैसेजिंग ऐप्स के लिए SIM-binding नियम किस विभाग के निर्देशों से 1 जनवरी 2027 से लागू हुए?"
+   }
+  },
+  {
+   "answer": 2,
+   "explain": {
+    "en": "UIDAI extended the waiver from 1 January to 31 December 2027; the prescribed fee for an email update is Rs 75.",
+    "hi": "UIDAI ने यह माफी 1 जनवरी से 31 दिसंबर 2027 तक बढ़ाई; सामान्यतः ईमेल अपडेट की फीस ₹75 है।"
+   },
+   "options": {
+    "en": [
+     "31 March 2027",
+     "30 June 2027",
+     "31 December 2027",
+     "31 December 2026"
+    ],
+    "hi": [
+     "31 मार्च 2027",
+     "30 जून 2027",
+     "31 दिसंबर 2027",
+     "31 दिसंबर 2026"
+    ]
+   },
+   "q": {
+    "en": "Till when has UIDAI extended the fee waiver for email updates through the Aadhaar mobile app?",
+    "hi": "UIDAI ने आधार मोबाइल ऐप से ईमेल अपडेट की फीस माफी कब तक बढ़ाई है?"
+   }
+  },
+  {
+   "answer": 1,
+   "explain": {
+    "en": "As per the Defence Ministry's year-end review, defence production reached a record Rs 1.78 lakh crore in FY 2025-26, 15.6% higher than the previous year.",
+    "hi": "रक्षा मंत्रालय की वर्षांत समीक्षा के अनुसार FY 2025-26 में रक्षा उत्पादन रिकॉर्ड ₹1.78 लाख करोड़ रहा, पिछले वर्ष से 15.6% अधिक।"
+   },
+   "options": {
+    "en": [
+     "Rs 1.54 lakh crore",
+     "Rs 1.78 lakh crore",
+     "Rs 2.10 lakh crore",
+     "Rs 84,643 crore"
+    ],
+    "hi": [
+     "₹1.54 लाख करोड़",
+     "₹1.78 लाख करोड़",
+     "₹2.10 लाख करोड़",
+     "₹84,643 करोड़"
+    ]
+   },
+   "q": {
+    "en": "What was India's defence production in FY 2025-26?",
+    "hi": "वित्त वर्ष 2025-26 में भारत का रक्षा उत्पादन कितना रहा?"
+   }
+  },
+  {
+   "answer": 2,
+   "explain": {
+    "en": "More than 71,000 appointment letters were to be given to newly recruited candidates in Central Government ministries, departments and organisations.",
+    "hi": "21वें रोजगार मेले में केंद्रीय मंत्रालयों, विभागों और संगठनों के नवनियुक्त उम्मीदवारों को 71,000 से अधिक नियुक्ति पत्र दिए जाने थे।"
+   },
+   "options": {
+    "en": [
+     "51,000",
+     "61,000",
+     "71,000",
+     "1,00,000"
+    ],
+    "hi": [
+     "51,000",
+     "61,000",
+     "71,000",
+     "1,00,000"
+    ]
+   },
+   "q": {
+    "en": "More than how many appointment letters were to be distributed at the 21st Rozgar Mela on 2 January 2027?",
+    "hi": "2 जनवरी 2027 को होने वाले 21वें रोजगार मेले में कितने से अधिक नियुक्ति पत्र दिए जाने थे?"
+   }
+  },
+  {
+   "answer": 2,
+   "explain": {
+    "en": "ISRO is planning 14 launches in 2027, with a focus on national space missions.",
+    "hi": "ISRO ने 2027 में 14 प्रक्षेपणों की योजना बनाई है, जिनमें राष्ट्रीय अंतरिक्ष मिशनों पर ध्यान है।"
+   },
+   "options": {
+    "en": [
+     "10",
+     "12",
+     "14",
+     "20"
+    ],
+    "hi": [
+     "10",
+     "12",
+     "14",
+     "20"
+    ]
+   },
+   "q": {
+    "en": "How many launches has ISRO planned in 2027?",
+    "hi": "ISRO ने 2027 में कितने प्रक्षेपण (launches) की योजना बनाई है?"
+   }
+  },
+  {
+   "answer": 1,
+   "explain": {
+    "en": "Catherine Pollard of Guyana serves as caretaker Secretary-General from 1 January to 28 February 2027, the first woman to lead the UN.",
+    "hi": "गुयाना की कैथरीन पोलार्ड 1 जनवरी से 28 फरवरी 2027 तक कार्यवाहक महासचिव रहेंगी; वे संयुक्त राष्ट्र का नेतृत्व करने वाली पहली महिला हैं।"
+   },
+   "options": {
+    "en": [
+     "Kenya",
+     "Guyana",
+     "Brazil",
+     "Portugal"
+    ],
+    "hi": [
+     "केन्या",
+     "गुयाना",
+     "ब्राज़ील",
+     "पुर्तगाल"
+    ]
+   },
+   "q": {
+    "en": "Catherine Pollard, who became caretaker UN Secretary-General from 1 January 2027, is from which country?",
+    "hi": "1 जनवरी 2027 से संयुक्त राष्ट्र की कार्यवाहक महासचिव बनीं कैथरीन पोलार्ड किस देश से हैं?"
+   }
+  },
+  {
+   "answer": 3,
+   "explain": {
+    "en": "Norway's Magnus Carlsen beat Ediz Gurel in Istanbul to win his 10th World Blitz title, his fifth in a row.",
+    "hi": "नॉर्वे के मैग्नस कार्लसन ने इस्तांबुल में एडिज़ गुरेल को हराकर अपना 10वाँ विश्व ब्लिट्ज़ खिताब जीता, लगातार पाँचवाँ।"
+   },
+   "options": {
+    "en": [
+     "7th",
+     "8th",
+     "9th",
+     "10th"
+    ],
+    "hi": [
+     "7वाँ",
+     "8वाँ",
+     "9वाँ",
+     "10वाँ"
+    ]
+   },
+   "q": {
+    "en": "Which World Blitz Chess title did Magnus Carlsen win in December 2026?",
+    "hi": "मैग्नस कार्लसन ने दिसंबर 2026 में अपना कौन-सा विश्व ब्लिट्ज़ शतरंज खिताब जीता?"
+   }
+  },
+  {
+   "answer": 1,
+   "explain": {
+    "en": "South Africa won the third and final Women's T20I by seven wickets to take the series 2-1.",
+    "hi": "दक्षिण अफ्रीका ने तीसरा और अंतिम महिला T20I सात विकेट से जीतकर श्रृंखला 2-1 से अपने नाम की।"
+   },
+   "options": {
+    "en": [
+     "3-0",
+     "2-1",
+     "1-0",
+     "2-0"
+    ],
+    "hi": [
+     "3-0",
+     "2-1",
+     "1-0",
+     "2-0"
+    ]
+   },
+   "q": {
+    "en": "By what score did the South Africa women's team win the T20I series against India?",
+    "hi": "दक्षिण अफ्रीका महिला टीम ने भारत के खिलाफ T20I श्रृंखला कितने से जीती?"
+   }
+  },
+  {
+   "answer": 1,
+   "explain": {
+    "en": "On 31 December 2026 the Manipur Cabinet approved the Rs 5.50 crore annual scheme; distinguished international sportspersons will get Rs 5,000 monthly pension via DBT.",
+    "hi": "31 दिसंबर 2026 को मणिपुर कैबिनेट ने ₹5.50 करोड़ वार्षिक वाली योजना मंज़ूर की; विशिष्ट अंतरराष्ट्रीय खिलाड़ियों को DBT से ₹5,000 मासिक पेंशन मिलेगी।"
+   },
+   "options": {
+    "en": [
+     "Rs 2.5 crore",
+     "Rs 5.5 crore",
+     "Rs 10 crore",
+     "Rs 15 crore"
+    ],
+    "hi": [
+     "₹2.5 करोड़",
+     "₹5.5 करोड़",
+     "₹10 करोड़",
+     "₹15 करोड़"
+    ]
+   },
+   "q": {
+    "en": "What annual outlay did the Manipur Cabinet approve for the CMST welfare scheme for sportspersons?",
+    "hi": "मणिपुर कैबिनेट ने खिलाड़ियों के कल्याण की CMST योजना के लिए वार्षिक कितनी राशि मंज़ूर की?"
+   }
+  }
+ ]
 }
